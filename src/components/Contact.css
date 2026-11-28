@@ -1,0 +1,85 @@
+/* ---- Contact ---- */
+.contact { background: var(--bg); }
+
+.contact__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.contact__left { display: flex; flex-direction: column; gap: 24px; }
+.contact__heading { max-width: 440px; }
+
+.contact__sub {
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.78;
+  color: var(--text-muted);
+}
+
+.contact__links { display: flex; flex-direction: column; gap: 0; margin-top: 8px; }
+
+.contact__link {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+  transition: padding-left 0.3s var(--ease);
+}
+.contact__link:last-child { border-bottom: none; }
+.contact__link:hover { padding-left: 8px; }
+
+.contact__link-label {
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.contact__link-value {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--text);
+  transition: color 0.25s;
+}
+.contact__link:hover .contact__link-value { color: var(--accent); }
+
+.contact__form { display: flex; flex-direction: column; gap: 24px; }
+.contact__field { display: flex; flex-direction: column; gap: 8px; }
+
+.contact__label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.contact__input {
+  background: var(--bg-card);
+  border: 1px solid var(--border-mid);
+  border-radius: var(--r-md);
+  padding: 14px 18px;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--text);
+  transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+  outline: none;
+  width: 100%;
+}
+.contact__input::placeholder { color: var(--text-muted); }
+.contact__input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+}
+
+.contact__textarea { resize: vertical; min-height: 140px; }
+.contact__submit { align-self: flex-start; font-size: 15px; padding: 14px 30px; }
+
+@media (max-width: 1024px) {
+  .contact__inner { grid-template-columns: 1fr; gap: 60px; }
+}

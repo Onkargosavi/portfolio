@@ -1,0 +1,246 @@
+.cn-hero {
+  padding-top: calc(var(--nav-h) + 48px);
+  padding-bottom: 56px;
+  background: var(--bg);
+}
+
+.cn-hero__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 56px;
+  padding-bottom: 72px;
+}
+
+.cn-hero__left {
+  max-width: 560px;
+}
+
+.cn-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-mid);
+  margin-bottom: 24px;
+}
+
+.cn-hero__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--bg-taupe);
+}
+
+.cn-hero__title {
+  font-size: clamp(3rem, 5.1vw, 4.45rem);
+  line-height: 1.05;
+  letter-spacing: -0.028em;
+  margin-bottom: 24px;
+}
+
+.cn-hero__desc {
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--text-mid);
+  max-width: 410px;
+  margin-bottom: 32px;
+}
+
+.cn-hero__ctas {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Right Portrait + Floating Card */
+.cn-hero__right {
+  position: relative;
+  padding-bottom: 28px;
+  padding-right: 28px;
+}
+
+.cn-hero__photo {
+  width: 100%;
+  aspect-ratio: 1 / 1.04;
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  background: #b8aa99;
+}
+
+.cn-hero__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.cn-hero__card {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 244px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 20px 22px;
+  box-shadow: 0 24px 52px rgba(28, 25, 22, 0.08);
+  transition: transform 0.4s var(--ease);
+}
+
+.cn-hero__card:hover {
+  transform: translateY(-4px);
+}
+
+.cn-hero__card-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-mid);
+  margin-bottom: 6px;
+}
+
+.cn-hero__green-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #3b9c6e;
+  box-shadow: 0 0 0 3px rgba(59, 156, 110, 0.16);
+}
+
+.cn-hero__card-title {
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.cn-hero__card-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 14px 0;
+}
+
+.cn-hero__card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.cn-hero__card-list li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12.5px;
+  color: var(--text-mid);
+}
+
+.cn-hero__card-list svg {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.cn-hero__signature {
+  margin-top: 16px;
+  height: 30px;
+}
+
+.cn-hero__signature img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Logo Cloud */
+.cn-hero__logos {
+  border-top: 1px solid var(--border);
+  padding-top: 32px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.cn-hero__logos-label {
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.cn-hero__logos-divider {
+  width: 1px;
+  height: 22px;
+  background: var(--border);
+  flex-shrink: 0;
+}
+
+.cn-hero__logos-row {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.cn-hero__logo-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  opacity: 0.85;
+  transition: opacity 0.25s var(--ease);
+}
+
+.cn-hero__logo-item:hover {
+  opacity: 1;
+}
+
+@media (max-width: 1024px) {
+  .cn-hero__grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+  .cn-hero__right {
+    max-width: 520px;
+  }
+  .cn-hero__logos {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+  .cn-hero__logos-divider {
+    display: none;
+  }
+  .cn-hero__logos-row {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .cn-hero {
+    padding-top: calc(var(--nav-h) + 28px);
+  }
+  .cn-hero__right {
+    padding-right: 0;
+    padding-bottom: 0;
+  }
+  .cn-hero__card {
+    position: static;
+    width: 100%;
+    margin-top: 16px;
+  }
+}

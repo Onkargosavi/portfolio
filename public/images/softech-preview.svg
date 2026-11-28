@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#DDD6CE"/>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#EAE4DC"/>
+      <stop offset="100%" stop-color="#CFC6BC"/>
+    </radialGradient>
+    <filter id="shadow" x="10%" y="10%" width="80%" height="85%">
+      <feDropShadow dx="0" dy="28" stdDeviation="32" flood-color="#1C1916" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#glow)"/>
+
+  <!-- Browser Mockup Window -->
+  <g filter="url(#shadow)">
+    <rect x="110" y="105" width="980" height="690" rx="18" fill="#FCFAF8"/>
+    <rect x="110.5" y="105.5" width="979" height="689" rx="17.5" stroke="#D8D2D0"/>
+
+    <!-- Top Chrome -->
+    <rect x="110" y="105" width="980" height="44" rx="18" fill="#F4F1F2"/>
+    <rect x="110" y="131" width="980" height="18" fill="#F4F1F2"/>
+    <line x1="110" y1="149" x2="1090" y2="149" stroke="#E8E4E3"/>
+    <circle cx="140" cy="127" r="5" fill="#D8D2D0"/>
+    <circle cx="158" cy="127" r="5" fill="#D8D2D0"/>
+    <circle cx="176" cy="127" r="5" fill="#D8D2D0"/>
+
+    <!-- URL Pill -->
+    <rect x="380" y="116" width="440" height="22" rx="11" fill="#FCFAF8" stroke="#E8E4E3"/>
+    <text x="600" y="131" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#7B6D67">softtechsolutionsandtraining.com</text>
+
+    <!-- Site Header -->
+    <rect x="160" y="178" width="24" height="24" rx="6" fill="#1C1916"/>
+    <text x="196" y="195" font-family="Georgia, serif" font-size="16" font-weight="600" fill="#1C1916">Softech Solutions</text>
+    <rect x="780" y="186" width="48" height="7" rx="3.5" fill="#D8D2D0"/>
+    <rect x="844" y="186" width="54" height="7" rx="3.5" fill="#D8D2D0"/>
+    <rect x="914" y="186" width="46" height="7" rx="3.5" fill="#D8D2D0"/>
+    <rect x="978" y="177" width="66" height="26" rx="7" fill="#1C1916"/>
+
+    <!-- Hero Banner Inside Mockup -->
+    <rect x="160" y="232" width="880" height="280" rx="14" fill="#1C1916"/>
+    <text x="210" y="294" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2" fill="#BBAD9E">TRAINING &amp; SOFTWARE SOLUTIONS</text>
+    <text x="210" y="346" font-family="Georgia, serif" font-size="38" fill="#FCFAF8">Empowering Careers &amp;</text>
+    <text x="210" y="392" font-family="Georgia, serif" font-size="38" fill="#BBAD9E" font-style="italic">Modern Web Platforms.</text>
+    <rect x="210" y="426" width="142" height="38" rx="8" fill="#FCFAF8"/>
+    <text x="281" y="450" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#1C1916">Explore Programs</text>
+    <rect x="366" y="426" width="124" height="38" rx="8" stroke="#463C39" fill="none"/>
+    <text x="428" y="450" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#FCFAF8">Contact Us</text>
+
+    <!-- Decorative Right Card Inside Hero -->
+    <rect x="735" y="264" width="265" height="216" rx="12" fill="#2B2522" stroke="#463C39"/>
+    <circle cx="767" cy="296" r="6" fill="#3B9C6E"/>
+    <text x="782" y="300" font-family="system-ui, sans-serif" font-size="11" fill="#FCFAF8">LIVE DEPLOYMENT</text>
+    <rect x="761" y="324" width="190" height="10" rx="5" fill="#463C39"/>
+    <rect x="761" y="348" width="140" height="10" rx="5" fill="#463C39"/>
+    <rect x="761" y="388" width="212" height="64" rx="8" fill="#1C1916"/>
+    <text x="779" y="416" font-family="system-ui, sans-serif" font-size="11" fill="#BBAD9E">Auth • REST APIs • Rate Limiting</text>
+    <text x="779" y="436" font-family="system-ui, sans-serif" font-size="11" fill="#7B6D67">Vercel &amp; Render Production</text>
+
+    <!-- Bottom Feature Cards -->
+    <rect x="160" y="538" width="276" height="205" rx="12" fill="#F4F1F2" stroke="#E8E4E3"/>
+    <rect x="184" y="564" width="34" height="34" rx="8" fill="#BBAD9E" fill-opacity="0.35"/>
+    <text x="184" y="628" font-family="Georgia, serif" font-size="19" fill="#1C1916">Authentication</text>
+    <rect x="184" y="648" width="210" height="8" rx="4" fill="#D8D2D0"/>
+    <rect x="184" y="666" width="170" height="8" rx="4" fill="#D8D2D0"/>
+
+    <rect x="462" y="538" width="276" height="205" rx="12" fill="#F4F1F2" stroke="#E8E4E3"/>
+    <rect x="486" y="564" width="34" height="34" rx="8" fill="#BBAD9E" fill-opacity="0.35"/>
+    <text x="486" y="628" font-family="Georgia, serif" font-size="19" fill="#1C1916">REST APIs</text>
+    <rect x="486" y="648" width="210" height="8" rx="4" fill="#D8D2D0"/>
+    <rect x="486" y="666" width="180" height="8" rx="4" fill="#D8D2D0"/>
+
+    <rect x="764" y="538" width="276" height="205" rx="12" fill="#F4F1F2" stroke="#E8E4E3"/>
+    <rect x="788" y="564" width="34" height="34" rx="8" fill="#BBAD9E" fill-opacity="0.35"/>
+    <text x="788" y="628" font-family="Georgia, serif" font-size="19" fill="#1C1916">Rate Limiting</text>
+    <rect x="788" y="648" width="210" height="8" rx="4" fill="#D8D2D0"/>
+    <rect x="788" y="666" width="160" height="8" rx="4" fill="#D8D2D0"/>
+  </g>
+</svg>

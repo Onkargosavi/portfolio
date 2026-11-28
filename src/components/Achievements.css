@@ -1,0 +1,50 @@
+/* ---- Achievements ---- */
+.achievements { background: var(--bg-alt); }
+.ach__header { margin-bottom: 40px; }
+.ach__divider { margin-bottom: 0; }
+
+.ach__list { display: flex; flex-direction: column; }
+
+.ach-row {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 28px;
+  align-items: center;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.3s var(--ease), padding-left 0.3s var(--ease);
+}
+.ach-row:last-child { border-bottom: none; }
+.ach-row:hover { background: rgba(255,255,255,0.02); padding-left: 8px; }
+
+.ach-row__icon {
+  font-size: 24px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px; height: 48px;
+  background: var(--surface);
+  border-radius: var(--r-md);
+  flex-shrink: 0;
+}
+
+.ach-row__body { display: flex; flex-direction: column; gap: 4px; }
+
+.ach-row__title {
+  font-family: var(--serif);
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.ach-row__sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  .ach-row { grid-template-columns: 44px 1fr; gap: 16px; }
+}

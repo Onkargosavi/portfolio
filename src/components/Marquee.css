@@ -1,0 +1,40 @@
+/* ---- Marquee ---- */
+.marquee {
+  overflow: hidden;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
+  background: var(--bg-alt);
+}
+
+.marquee__track {
+  display: flex;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee__inner {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0;
+  will-change: transform;
+}
+
+.marquee__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.marquee__dot {
+  font-size: 6px;
+  color: var(--accent);
+}

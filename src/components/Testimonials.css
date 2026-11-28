@@ -1,0 +1,127 @@
+.cn-testi {
+  background: var(--bg);
+  padding: 120px 0;
+}
+
+.cn-testi__header {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: end;
+  gap: 48px;
+  margin-bottom: 56px;
+}
+
+.cn-testi__title {
+  font-size: clamp(2.4rem, 4.1vw, 3.4rem);
+}
+
+.cn-testi__subtitle {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text-mid);
+  max-width: 420px;
+  justify-self: end;
+}
+
+.cn-testi__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.cn-testi-card {
+  background: var(--bg);
+  border: 1px solid var(--border-mid);
+  border-radius: var(--r-lg);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s var(--ease);
+}
+
+.cn-testi-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--bg-taupe);
+  box-shadow: 0 20px 44px rgba(28, 25, 22, 0.06);
+}
+
+.cn-testi-card__stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.cn-testi-card__quote {
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.cn-testi-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.cn-testi-card__author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cn-testi-card__avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--bg-card);
+}
+
+.cn-testi-card__name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.cn-testi-card__role {
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.cn-testi-card__x {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-mid);
+  transition: color 0.2s var(--ease), gap 0.2s var(--ease);
+}
+
+.cn-testi-card__x:hover {
+  color: var(--text);
+  gap: 9px;
+}
+
+@media (max-width: 860px) {
+  .cn-testi {
+    padding: 80px 0;
+  }
+  .cn-testi__header {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .cn-testi__subtitle {
+    justify-self: start;
+  }
+  .cn-testi__grid {
+    grid-template-columns: 1fr;
+  }
+}

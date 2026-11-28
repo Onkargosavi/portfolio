@@ -1,0 +1,105 @@
+/* ---- Experience ---- */
+.experience__header { margin-bottom: 40px; }
+.exp__divider { margin-bottom: 0; }
+.experience__list { display: flex; flex-direction: column; }
+
+.exp-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 48px;
+  padding: 48px 0;
+  border-bottom: 1px solid var(--border);
+}
+.exp-row:last-child { border-bottom: none; }
+
+.exp-row__left { display: flex; flex-direction: column; gap: 10px; }
+
+.exp-row__id {
+  font-family: var(--serif);
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+.exp-row__period {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-mid);
+}
+
+.exp-row__type {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-top: 4px;
+}
+
+.exp-row__right { display: flex; flex-direction: column; gap: 12px; }
+
+.exp-row__role {
+  font-family: var(--serif);
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.exp-row__company {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.exp-row__company--link {
+  display: inline-block;
+  transition: color 0.25s var(--ease);
+}
+.exp-row__company--link:hover { color: var(--accent); }
+
+.exp-row__bullets {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 0;
+  list-style: none;
+  margin-top: 4px;
+}
+
+.exp-row__bullets li {
+  font-size: 14.5px;
+  font-weight: 300;
+  line-height: 1.65;
+  color: var(--text-muted);
+  display: flex;
+  gap: 10px;
+}
+
+.exp-row__bullets li::before {
+  content: '—';
+  flex-shrink: 0;
+  color: var(--accent);
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.exp-row__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+
+.exp-row__tag {
+  padding: 4px 11px;
+  border: 1px solid var(--border-mid);
+  border-radius: var(--r-pill);
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-mid);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 768px) {
+  .exp-row { grid-template-columns: 1fr; gap: 20px; padding: 32px 0; }
+}
