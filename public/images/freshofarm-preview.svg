@@ -1,144 +1,348 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
   <defs>
-    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#1a3d1f;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#2d6a35;stop-opacity:1" />
+    <!-- Sky gradient: warm golden hour matching site palette -->
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   style="stop-color:#c8975a;stop-opacity:1" />
+      <stop offset="40%"  style="stop-color:#e8b87a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5d9a0;stop-opacity:1" />
     </linearGradient>
-    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#f4fdf5;stop-opacity:1" />
+    <!-- Field gradient -->
+    <linearGradient id="field1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   style="stop-color:#4a7c3f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d5a28;stop-opacity:1" />
     </linearGradient>
-    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#4caf50;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#66bb6a;stop-opacity:1" />
+    <linearGradient id="field2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   style="stop-color:#6a9e4f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4a7c3f;stop-opacity:1" />
     </linearGradient>
-    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
-      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#00000022"/>
+    <linearGradient id="field3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   style="stop-color:#8ab866;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6a9e4f;stop-opacity:1" />
+    </linearGradient>
+    <!-- Soil gradient -->
+    <linearGradient id="soil" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   style="stop-color:#5c3d1e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b2410;stop-opacity:1" />
+    </linearGradient>
+    <!-- Warm overlay -->
+    <linearGradient id="warmOverlay" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   style="stop-color:#1c1916;stop-opacity:0.45" />
+      <stop offset="50%"  style="stop-color:#1c1916;stop-opacity:0" />
+      <stop offset="100%" style="stop-color:#1c1916;stop-opacity:0.1" />
+    </linearGradient>
+    <!-- Sun glow -->
+    <radialGradient id="sunGlow" cx="78%" cy="22%" r="30%">
+      <stop offset="0%"   style="stop-color:#ffe08a;stop-opacity:0.9" />
+      <stop offset="40%"  style="stop-color:#f5b942;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#c8975a;stop-opacity:0" />
+    </radialGradient>
+    <!-- Vignette -->
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="60%"  style="stop-color:#000000;stop-opacity:0" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.35" />
+    </radialGradient>
+    <filter id="blur2">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <filter id="blur5">
+      <feGaussianBlur stdDeviation="5"/>
     </filter>
   </defs>
 
-  <!-- Background -->
-  <rect width="1200" height="750" fill="#f4fdf5"/>
+  <!-- ══ SKY ══ -->
+  <rect width="1200" height="750" fill="url(#sky)"/>
 
-  <!-- Navbar -->
-  <rect width="1200" height="62" fill="white" filter="url(#shadow)"/>
-  <!-- Logo leaf icon -->
-  <ellipse cx="36" cy="31" rx="10" ry="14" fill="#4caf50" transform="rotate(-20,36,31)"/>
-  <ellipse cx="36" cy="31" rx="5" ry="11" fill="#2e7d32" transform="rotate(-20,36,31)"/>
-  <text x="54" y="37" font-family="Arial, sans-serif" font-weight="800" font-size="17" fill="#1a3d1f">fresho<tspan fill="#4caf50">farm</tspan></text>
-  <!-- Nav links -->
-  <text x="400" y="37" font-family="Arial, sans-serif" font-size="13" fill="#555">Home</text>
-  <text x="470" y="37" font-family="Arial, sans-serif" font-size="13" fill="#555">Shop</text>
-  <text x="530" y="37" font-family="Arial, sans-serif" font-size="13" fill="#555">Vendors</text>
-  <text x="610" y="37" font-family="Arial, sans-serif" font-size="13" fill="#555">About</text>
-  <text x="670" y="37" font-family="Arial, sans-serif" font-size="13" fill="#555">Contact</text>
-  <!-- CTA Button -->
-  <rect x="1070" y="14" width="110" height="34" rx="17" fill="url(#btnGrad)"/>
-  <text x="1125" y="36" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="white" text-anchor="middle">Order Now</text>
-  <!-- Cart icon -->
-  <rect x="1020" y="20" width="22" height="18" rx="3" fill="none" stroke="#4caf50" stroke-width="2"/>
-  <path d="M1016 20 L1019 14 L1046 14" fill="none" stroke="#4caf50" stroke-width="2"/>
-  <circle cx="1025" cy="41" r="3" fill="#4caf50"/>
-  <circle cx="1038" cy="41" r="3" fill="#4caf50"/>
-  <text x="1037" y="12" font-family="Arial, sans-serif" font-size="10" fill="white" font-weight="700" text-anchor="middle" fill="#4caf50">2</text>
+  <!-- Sun glow halo -->
+  <ellipse cx="940" cy="165" rx="260" ry="200" fill="url(#sunGlow)"/>
 
-  <!-- Hero Section -->
-  <rect y="62" width="1200" height="360" fill="url(#heroBg)"/>
+  <!-- Sun disc -->
+  <circle cx="940" cy="155" r="52" fill="#ffe08a" opacity="0.95"/>
+  <circle cx="940" cy="155" r="40" fill="#fff4c2" opacity="0.9"/>
 
-  <!-- Decorative circles -->
-  <circle cx="900" cy="180" r="220" fill="#ffffff08"/>
-  <circle cx="1050" cy="80" r="120" fill="#ffffff05"/>
+  <!-- Sun rays -->
+  <g stroke="#ffe08a" stroke-width="2.5" opacity="0.6">
+    <line x1="940" y1="88"  x2="940" y2="70"/>
+    <line x1="940" y1="222" x2="940" y2="240"/>
+    <line x1="873" y1="122" x2="860" y2="109"/>
+    <line x1="1007" y1="122" x2="1020" y2="109"/>
+    <line x1="873" y1="188" x2="860" y2="201"/>
+    <line x1="1007" y1="188" x2="1020" y2="201"/>
+    <line x1="853" y1="155" x2="835" y2="155"/>
+    <line x1="1027" y1="155" x2="1045" y2="155"/>
+  </g>
 
-  <!-- Badge -->
-  <rect x="80" y="110" width="210" height="28" rx="14" fill="#ffffff20"/>
-  <circle cx="98" cy="124" r="5" fill="#76ff7a"/>
-  <text x="112" y="129" font-family="Arial, sans-serif" font-size="12" fill="#ffffffcc">🌿 100% Organic &amp; Fresh</text>
+  <!-- ══ DISTANT HILLS (bg-taupe tones) ══ -->
+  <ellipse cx="200"  cy="410" rx="320" ry="140" fill="#a08060" opacity="0.5" filter="url(#blur5)"/>
+  <ellipse cx="600"  cy="430" rx="380" ry="120" fill="#8a7055" opacity="0.4" filter="url(#blur5)"/>
+  <ellipse cx="1050" cy="420" rx="300" ry="130" fill="#a08060" opacity="0.45" filter="url(#blur5)"/>
 
-  <!-- Hero headline -->
-  <text x="80" y="185" font-family="Arial, sans-serif" font-weight="900" font-size="54" fill="white">Farm Fresh.</text>
-  <text x="80" y="248" font-family="Arial, sans-serif" font-weight="900" font-size="54" fill="#76ff7a">Delivered Daily.</text>
-  <text x="80" y="295" font-family="Arial, sans-serif" font-size="16" fill="#ffffffaa" letter-spacing="0.3">Get the freshest vegetables, fruits &amp; dairy</text>
-  <text x="80" y="315" font-family="Arial, sans-serif" font-size="16" fill="#ffffffaa">straight from local farms to your doorstep.</text>
+  <!-- ══ BACKGROUND FIELD ROWS (perspective, receding) ══ -->
+  <!-- Horizon strip -->
+  <rect x="0" y="395" width="1200" height="18" fill="#3d6b32" opacity="0.7"/>
 
-  <!-- Buttons -->
-  <rect x="80" y="338" width="160" height="44" rx="22" fill="url(#btnGrad)"/>
-  <text x="160" y="366" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="white" text-anchor="middle">Shop Now →</text>
-  <rect x="258" y="338" width="150" height="44" rx="22" fill="none" stroke="#ffffff50" stroke-width="2"/>
-  <text x="333" y="366" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="white" text-anchor="middle">Our Vendors</text>
+  <!-- Field stripe 1 (far) -->
+  <polygon points="0,395 1200,395 1200,420 0,420" fill="#4a7c3f"/>
+  <!-- Crop rows far -->
+  <g stroke="#2d5a28" stroke-width="1.2" opacity="0.5">
+    <line x1="80"  y1="395" x2="80"  y2="420"/>
+    <line x1="160" y1="395" x2="160" y2="420"/>
+    <line x1="240" y1="395" x2="240" y2="420"/>
+    <line x1="320" y1="395" x2="320" y2="420"/>
+    <line x1="400" y1="395" x2="400" y2="420"/>
+    <line x1="480" y1="395" x2="480" y2="420"/>
+    <line x1="560" y1="395" x2="560" y2="420"/>
+    <line x1="640" y1="395" x2="640" y2="420"/>
+    <line x1="720" y1="395" x2="720" y2="420"/>
+    <line x1="800" y1="395" x2="800" y2="420"/>
+    <line x1="880" y1="395" x2="880" y2="420"/>
+    <line x1="960" y1="395" x2="960" y2="420"/>
+    <line x1="1040" y1="395" x2="1040" y2="420"/>
+    <line x1="1120" y1="395" x2="1120" y2="420"/>
+  </g>
 
-  <!-- Hero product image (stylized veggie bowl) -->
-  <ellipse cx="940" cy="300" rx="180" ry="140" fill="#ffffff15" />
-  <!-- Plate -->
-  <ellipse cx="940" cy="320" rx="150" ry="30" fill="#1a3d1f"/>
-  <ellipse cx="940" cy="300" rx="140" ry="90" fill="#2d5a2e"/>
-  <!-- Veggies -->
-  <ellipse cx="900" cy="275" rx="45" ry="38" fill="#ff5722"/>
-  <ellipse cx="900" cy="275" rx="40" ry="33" fill="#ff7043"/>
-  <text x="898" y="280" font-family="Arial" font-size="36" text-anchor="middle">🍅</text>
-  <text x="960" y="262" font-family="Arial" font-size="36" text-anchor="middle">🥦</text>
-  <text x="860" y="310" font-family="Arial" font-size="28" text-anchor="middle">🥕</text>
-  <text x="990" y="305" font-family="Arial" font-size="28" text-anchor="middle">🫑</text>
-  <text x="935" y="300" font-family="Arial" font-size="40" text-anchor="middle">🥬</text>
+  <!-- Field stripe 2 (mid-far) -->
+  <polygon points="0,420 1200,420 1200,470 0,470" fill="#5a8f47"/>
+  <!-- Soil strip between -->
+  <polygon points="0,462 1200,462 1200,473 0,473" fill="#5c3d1e" opacity="0.6"/>
+  <!-- Crop rows -->
+  <g stroke="#2d5a28" stroke-width="1.5" opacity="0.4">
+    <line x1="60"  y1="420" x2="55"  y2="470"/>
+    <line x1="150" y1="420" x2="143" y2="470"/>
+    <line x1="240" y1="420" x2="231" y2="470"/>
+    <line x1="330" y1="420" x2="319" y2="470"/>
+    <line x1="420" y1="420" x2="407" y2="470"/>
+    <line x1="510" y1="420" x2="495" y2="470"/>
+    <line x1="600" y1="420" x2="583" y2="470"/>
+    <line x1="690" y1="420" x2="671" y2="470"/>
+    <line x1="780" y1="420" x2="759" y2="470"/>
+    <line x1="870" y1="420" x2="847" y2="470"/>
+    <line x1="960" y1="420" x2="935" y2="470"/>
+    <line x1="1050" y1="420" x2="1023" y2="470"/>
+    <line x1="1140" y1="420" x2="1111" y2="470"/>
+  </g>
 
-  <!-- Stats strip -->
-  <rect y="422" width="1200" height="70" fill="white"/>
-  <text x="200" y="450" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#1a3d1f" text-anchor="middle">500+</text>
-  <text x="200" y="470" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Local Vendors</text>
-  <line x1="390" y1="435" x2="390" y2="475" stroke="#e0e0e0" stroke-width="1"/>
-  <text x="500" y="450" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#1a3d1f" text-anchor="middle">12k+</text>
-  <text x="500" y="470" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Happy Customers</text>
-  <line x1="690" y1="435" x2="690" y2="475" stroke="#e0e0e0" stroke-width="1"/>
-  <text x="800" y="450" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#1a3d1f" text-anchor="middle">Same Day</text>
-  <text x="800" y="470" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Delivery</text>
-  <line x1="990" y1="435" x2="990" y2="475" stroke="#e0e0e0" stroke-width="1"/>
-  <text x="1100" y="450" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#1a3d1f" text-anchor="middle">100%</text>
-  <text x="1100" y="470" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Organic Certified</text>
+  <!-- Field stripe 3 (mid) with perspective crop rows -->
+  <polygon points="0,470 1200,470 1200,560 0,560" fill="url(#field1)"/>
+  <!-- Soil paths between crop rows -->
+  <polygon points="0,548 1200,548 1200,563 0,563" fill="#5c3d1e" opacity="0.5"/>
+  <!-- Perspective crop lines (wider spacing near viewer) -->
+  <g stroke="#2d5a28" stroke-width="2" opacity="0.5">
+    <line x1="50"  y1="470" x2="40"  y2="560"/>
+    <line x1="145" y1="470" x2="130" y2="560"/>
+    <line x1="240" y1="470" x2="220" y2="560"/>
+    <line x1="335" y1="470" x2="310" y2="560"/>
+    <line x1="430" y1="470" x2="400" y2="560"/>
+    <line x1="525" y1="470" x2="490" y2="560"/>
+    <line x1="620" y1="470" x2="580" y2="560"/>
+    <line x1="715" y1="470" x2="670" y2="560"/>
+    <line x1="810" y1="470" x2="760" y2="560"/>
+    <line x1="905" y1="470" x2="850" y2="560"/>
+    <line x1="1000" y1="470" x2="940" y2="560"/>
+    <line x1="1095" y1="470" x2="1030" y2="560"/>
+    <line x1="1170" y1="470" x2="1115" y2="560"/>
+  </g>
 
-  <!-- Product Cards Section -->
-  <rect y="492" width="1200" height="258" fill="#f4fdf5"/>
-  <text x="600" y="525" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#1a3d1f" text-anchor="middle">Today's Fresh Picks</text>
+  <!-- ══ CLOSE FIELD (foreground) ══ -->
+  <polygon points="0,555 1200,555 1200,750 0,750" fill="url(#soil)"/>
 
-  <!-- Card 1 -->
-  <rect x="60" y="540" width="230" height="175" rx="16" fill="white" filter="url(#shadow)"/>
-  <rect x="60" y="540" width="230" height="90" rx="16" fill="#e8f5e9"/>
-  <rect x="60" y="596" width="230" height="34" fill="#e8f5e9"/>
-  <text x="175" y="600" font-family="Arial" font-size="40" text-anchor="middle">🥦</text>
-  <text x="175" y="660" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#1a3d1f" text-anchor="middle">Broccoli</text>
-  <text x="175" y="678" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Fresh · 500g</text>
-  <text x="120" y="700" font-family="Arial, sans-serif" font-weight="800" font-size="14" fill="#4caf50">₹ 49</text>
-  <rect x="210" y="686" width="60" height="24" rx="12" fill="url(#btnGrad)"/>
-  <text x="240" y="703" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="white" text-anchor="middle">Add +</text>
+  <!-- ══ CROP ROWS (close, tall plants) ══ -->
+  <!-- Row 1 soil ridge -->
+  <polygon points="0,555 1200,555 1190,575 10,575" fill="#6b4520" opacity="0.6"/>
 
-  <!-- Card 2 -->
-  <rect x="320" y="540" width="230" height="175" rx="16" fill="white" filter="url(#shadow)"/>
-  <rect x="320" y="540" width="230" height="90" rx="16" fill="#fff3e0"/>
-  <rect x="320" y="596" width="230" height="34" fill="#fff3e0"/>
-  <text x="435" y="600" font-family="Arial" font-size="40" text-anchor="middle">🥕</text>
-  <text x="435" y="660" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#1a3d1f" text-anchor="middle">Carrots</text>
-  <text x="435" y="678" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Fresh · 1 kg</text>
-  <text x="380" y="700" font-family="Arial, sans-serif" font-weight="800" font-size="14" fill="#4caf50">₹ 35</text>
-  <rect x="470" y="686" width="60" height="24" rx="12" fill="url(#btnGrad)"/>
-  <text x="500" y="703" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="white" text-anchor="middle">Add +</text>
+  <!-- WHEAT / CROP stalks — left cluster -->
+  <g fill="#8ab866">
+    <!-- Stalk group left -->
+    <rect x="30"  y="490" width="4" height="68" rx="2"/>
+    <rect x="55"  y="488" width="4" height="70" rx="2"/>
+    <rect x="80"  y="492" width="4" height="66" rx="2"/>
+    <rect x="105" y="487" width="4" height="71" rx="2"/>
+    <rect x="130" y="491" width="4" height="67" rx="2"/>
+    <rect x="155" y="489" width="4" height="69" rx="2"/>
+    <rect x="180" y="493" width="4" height="65" rx="2"/>
+    <rect x="205" y="488" width="4" height="70" rx="2"/>
+    <rect x="230" y="490" width="4" height="68" rx="2"/>
+    <rect x="255" y="486" width="4" height="72" rx="2"/>
+  </g>
+  <!-- Wheat heads left -->
+  <g fill="#c8a850" opacity="0.95">
+    <ellipse cx="32"  cy="486" rx="5"  ry="12"/>
+    <ellipse cx="57"  cy="484" rx="5"  ry="12"/>
+    <ellipse cx="82"  cy="488" rx="5"  ry="12"/>
+    <ellipse cx="107" cy="483" rx="5"  ry="12"/>
+    <ellipse cx="132" cy="487" rx="5"  ry="12"/>
+    <ellipse cx="157" cy="485" rx="5"  ry="12"/>
+    <ellipse cx="182" cy="489" rx="5"  ry="12"/>
+    <ellipse cx="207" cy="484" rx="5"  ry="12"/>
+    <ellipse cx="232" cy="486" rx="5"  ry="12"/>
+    <ellipse cx="257" cy="482" rx="5"  ry="12"/>
+  </g>
 
-  <!-- Card 3 -->
-  <rect x="580" y="540" width="230" height="175" rx="16" fill="white" filter="url(#shadow)"/>
-  <rect x="580" y="540" width="230" height="90" rx="16" fill="#fce4ec"/>
-  <rect x="580" y="596" width="230" height="34" fill="#fce4ec"/>
-  <text x="695" y="600" font-family="Arial" font-size="40" text-anchor="middle">🍅</text>
-  <text x="695" y="660" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#1a3d1f" text-anchor="middle">Tomatoes</text>
-  <text x="695" y="678" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Fresh · 1 kg</text>
-  <text x="640" y="700" font-family="Arial, sans-serif" font-weight="800" font-size="14" fill="#4caf50">₹ 40</text>
-  <rect x="730" y="686" width="60" height="24" rx="12" fill="url(#btnGrad)"/>
-  <text x="760" y="703" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="white" text-anchor="middle">Add +</text>
+  <!-- WHEAT stalks — right cluster -->
+  <g fill="#8ab866">
+    <rect x="850"  y="488" width="4" height="70" rx="2"/>
+    <rect x="876"  y="492" width="4" height="66" rx="2"/>
+    <rect x="902"  y="487" width="4" height="71" rx="2"/>
+    <rect x="928"  y="490" width="4" height="68" rx="2"/>
+    <rect x="954"  y="486" width="4" height="72" rx="2"/>
+    <rect x="980"  y="491" width="4" height="67" rx="2"/>
+    <rect x="1006" y="488" width="4" height="70" rx="2"/>
+    <rect x="1032" y="493" width="4" height="65" rx="2"/>
+    <rect x="1058" y="489" width="4" height="69" rx="2"/>
+    <rect x="1084" y="487" width="4" height="71" rx="2"/>
+    <rect x="1110" y="490" width="4" height="68" rx="2"/>
+    <rect x="1136" y="485" width="4" height="73" rx="2"/>
+    <rect x="1162" y="491" width="4" height="67" rx="2"/>
+  </g>
+  <g fill="#c8a850" opacity="0.95">
+    <ellipse cx="852"  cy="484" rx="5" ry="12"/>
+    <ellipse cx="878"  cy="488" rx="5" ry="12"/>
+    <ellipse cx="904"  cy="483" rx="5" ry="12"/>
+    <ellipse cx="930"  cy="486" rx="5" ry="12"/>
+    <ellipse cx="956"  cy="482" rx="5" ry="12"/>
+    <ellipse cx="982"  cy="487" rx="5" ry="12"/>
+    <ellipse cx="1008" cy="484" rx="5" ry="12"/>
+    <ellipse cx="1034" cy="489" rx="5" ry="12"/>
+    <ellipse cx="1060" cy="485" rx="5" ry="12"/>
+    <ellipse cx="1086" cy="483" rx="5" ry="12"/>
+    <ellipse cx="1112" cy="486" rx="5" ry="12"/>
+    <ellipse cx="1138" cy="481" rx="5" ry="12"/>
+    <ellipse cx="1164" cy="487" rx="5" ry="12"/>
+  </g>
 
-  <!-- Card 4 -->
-  <rect x="840" y="540" width="230" height="175" rx="16" fill="white" filter="url(#shadow)"/>
-  <rect x="840" y="540" width="230" height="90" rx="16" fill="#f3e5f5"/>
-  <rect x="840" y="596" width="230" height="34" fill="#f3e5f5"/>
-  <text x="955" y="600" font-family="Arial" font-size="40" text-anchor="middle">🫑</text>
-  <text x="955" y="660" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#1a3d1f" text-anchor="middle">Capsicum</text>
-  <text x="955" y="678" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Fresh · 500g</text>
-  <text x="900" y="700" font-family="Arial, sans-serif" font-weight="800" font-size="14" fill="#4caf50">₹ 55</text>
-  <rect x="990" y="686" width="60" height="24" rx="12" fill="url(#btnGrad)"/>
-  <text x="1020" y="703" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="white" text-anchor="middle">Add +</text>
+  <!-- ══ LARGE VEGETABLE PLANTS (centre foreground) ══ -->
+  <!-- Tomato plant left-center -->
+  <rect x="318" y="492" width="6" height="66" rx="3" fill="#5c8a3a"/>
+  <circle cx="310" cy="468" r="28" fill="#4a7c2e" opacity="0.9"/>
+  <circle cx="332" cy="460" r="22" fill="#5a9038" opacity="0.9"/>
+  <circle cx="348" cy="472" r="18" fill="#4a7c2e" opacity="0.85"/>
+  <!-- Tomatoes (red fruits) -->
+  <circle cx="308" cy="472" r="10" fill="#d9442a"/>
+  <circle cx="308" cy="472" r="7"  fill="#e85533" opacity="0.9"/>
+  <circle cx="330" cy="463" r="9"  fill="#d9442a"/>
+  <circle cx="345" cy="476" r="8"  fill="#c73a22"/>
+  <circle cx="318" cy="460" r="7"  fill="#e85533"/>
+  <!-- Tomato stem tops -->
+  <path d="M308 462 Q305 455 310 450" stroke="#4a7c2e" stroke-width="2" fill="none"/>
+  <path d="M330 454 Q328 447 332 443" stroke="#4a7c2e" stroke-width="2" fill="none"/>
+
+  <!-- Leafy greens / cabbage center -->
+  <ellipse cx="600" cy="508" rx="55" ry="40" fill="#2d6a1e" opacity="0.9"/>
+  <ellipse cx="600" cy="500" rx="48" ry="34" fill="#3d8028"/>
+  <ellipse cx="600" cy="494" rx="38" ry="26" fill="#4a9430"/>
+  <ellipse cx="600" cy="490" rx="28" ry="18" fill="#5aaa38" opacity="0.95"/>
+  <ellipse cx="600" cy="487" rx="18" ry="12" fill="#6abe44"/>
+  <!-- Leaf veins -->
+  <path d="M570 508 Q590 490 610 508" stroke="#2d6a1e" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M555 515 Q590 495 630 515" stroke="#2d6a1e" stroke-width="1.5" fill="none" opacity="0.4"/>
+
+  <!-- Bell pepper plant right-center -->
+  <rect x="778" y="494" width="6" height="64" rx="3" fill="#5c8a3a"/>
+  <circle cx="772" cy="470" r="26" fill="#4a7c2e" opacity="0.9"/>
+  <circle cx="794" cy="463" r="20" fill="#5a9038" opacity="0.9"/>
+  <circle cx="808" cy="474" r="17" fill="#4a7c2e" opacity="0.85"/>
+  <!-- Peppers (yellow/green) -->
+  <ellipse cx="770" cy="473" rx="8" ry="12" fill="#e8c72a" transform="rotate(-15,770,473)"/>
+  <ellipse cx="793" cy="466" rx="7" ry="11" fill="#c8e830" transform="rotate(10,793,466)"/>
+  <ellipse cx="806" cy="477" rx="7" ry="10" fill="#e8c72a" transform="rotate(-8,806,477)"/>
+
+  <!-- ══ FOREGROUND SOIL ROWS ══ -->
+  <g fill="#6b4520" opacity="0.4">
+    <ellipse cx="150" cy="610" rx="140" ry="12"/>
+    <ellipse cx="450" cy="630" rx="130" ry="11"/>
+    <ellipse cx="750" cy="615" rx="145" ry="12"/>
+    <ellipse cx="1050" cy="635" rx="135" ry="11"/>
+  </g>
+
+  <!-- ══ FOREGROUND PLANT ROWS (bottom) ══ -->
+  <!-- Small seedlings row -->
+  <g fill="#4a9430">
+    <ellipse cx="60"  cy="620" rx="22" ry="16"/>
+    <ellipse cx="120" cy="615" rx="20" ry="14"/>
+    <ellipse cx="180" cy="622" rx="23" ry="15"/>
+    <ellipse cx="240" cy="617" rx="21" ry="15"/>
+    <ellipse cx="300" cy="621" rx="22" ry="14"/>
+    <ellipse cx="360" cy="616" rx="20" ry="16"/>
+    <ellipse cx="420" cy="623" rx="22" ry="15"/>
+    <ellipse cx="480" cy="618" rx="21" ry="14"/>
+    <ellipse cx="540" cy="621" rx="23" ry="16"/>
+    <ellipse cx="600" cy="617" rx="22" ry="15"/>
+    <ellipse cx="660" cy="622" rx="21" ry="14"/>
+    <ellipse cx="720" cy="618" rx="22" ry="16"/>
+    <ellipse cx="780" cy="621" rx="23" ry="15"/>
+    <ellipse cx="840" cy="617" rx="20" ry="14"/>
+    <ellipse cx="900" cy="622" rx="22" ry="16"/>
+    <ellipse cx="960" cy="618" rx="21" ry="15"/>
+    <ellipse cx="1020" cy="621" rx="23" ry="14"/>
+    <ellipse cx="1080" cy="617" rx="22" ry="16"/>
+    <ellipse cx="1140" cy="622" rx="21" ry="15"/>
+  </g>
+
+  <!-- ══ FARMHOUSE (right side) ══ -->
+  <rect x="1050" y="330" width="130" height="80" fill="#bbad9e"/>
+  <rect x="1040" y="295" width="150" height="40" fill="#8c6a44"/>
+  <!-- Roof triangle -->
+  <polygon points="1035,310 1115,260 1195,310" fill="#6b4520"/>
+  <polygon points="1035,310 1115,270 1195,310" fill="#7a5228"/>
+  <!-- Door -->
+  <rect x="1096" y="368" width="28" height="42" rx="4" fill="#6b4520"/>
+  <circle cx="1118" cy="390" r="2.5" fill="#c8a850"/>
+  <!-- Windows -->
+  <rect x="1062" y="345" width="22" height="20" rx="3" fill="#f5d9a0" opacity="0.8"/>
+  <rect x="1156" y="345" width="22" height="20" rx="3" fill="#f5d9a0" opacity="0.8"/>
+  <!-- Chimney -->
+  <rect x="1145" y="265" width="16" height="38" rx="2" fill="#5c3d1e"/>
+  <!-- Smoke -->
+  <circle cx="1153" cy="258" r="8"  fill="#bbad9e" opacity="0.4"/>
+  <circle cx="1148" cy="244" r="7"  fill="#bbad9e" opacity="0.3"/>
+  <circle cx="1155" cy="231" r="6"  fill="#bbad9e" opacity="0.2"/>
+
+  <!-- ══ TREE (left side) ══ -->
+  <rect x="95" y="345" width="12" height="115" rx="4" fill="#5c3d1e"/>
+  <ellipse cx="101" cy="318" rx="52" ry="48" fill="#2d5a28"/>
+  <ellipse cx="80"  cy="330" rx="38" ry="34" fill="#3d7032"/>
+  <ellipse cx="122" cy="325" rx="36" ry="32" fill="#3d7032"/>
+  <ellipse cx="101" cy="300" rx="40" ry="36" fill="#4a8a3c"/>
+
+  <!-- Another smaller tree far -->
+  <rect x="195" y="368" width="8" height="80" rx="3" fill="#5c3d1e"/>
+  <ellipse cx="199" cy="348" rx="34" ry="30" fill="#2d5a28"/>
+  <ellipse cx="199" cy="338" rx="26" ry="24" fill="#3d7032"/>
+
+  <!-- ══ BIRDS (distant, sky) ══ -->
+  <g fill="none" stroke="#1c1916" stroke-width="1.5" opacity="0.4">
+    <path d="M700 220 Q710 212 720 220"/>
+    <path d="M730 215 Q740 207 750 215"/>
+    <path d="M760 225 Q768 218 776 225"/>
+    <path d="M650 235 Q658 228 666 235"/>
+  </g>
+
+  <!-- ══ BRANDING OVERLAY ══ -->
+  <!-- Dark band at bottom for text -->
+  <rect x="0" y="680" width="1200" height="70" fill="#1c1916" opacity="0.75"/>
+
+  <!-- FreshoFarm wordmark -->
+  <!-- Leaf icon -->
+  <ellipse cx="68" cy="715" rx="12" ry="17" fill="#6abe44" transform="rotate(-20,68,715)"/>
+  <ellipse cx="68" cy="715" rx="6"  ry="13" fill="#4a9430" transform="rotate(-20,68,715)"/>
+  <!-- Brand name -->
+  <text x="90" y="723" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#fcfaf8">fresho<tspan fill="#8ab866">farm</tspan></text>
+  <!-- Tagline -->
+  <text x="90" y="742" font-family="Arial, sans-serif" font-size="12" fill="#bbad9e" letter-spacing="2">FARM TO DOORSTEP · FRESH DAILY</text>
+
+  <!-- Tech tags right -->
+  <rect x="860" y="690" width="90" height="24" rx="12" fill="#bbad9e" opacity="0.25"/>
+  <text x="905" y="707" font-family="Arial, sans-serif" font-size="11" fill="#fcfaf8" text-anchor="middle">Node.js</text>
+  <rect x="965" y="690" width="80" height="24" rx="12" fill="#bbad9e" opacity="0.25"/>
+  <text x="1005" y="707" font-family="Arial, sans-serif" font-size="11" fill="#fcfaf8" text-anchor="middle">React</text>
+  <rect x="1058" y="690" width="90" height="24" rx="12" fill="#bbad9e" opacity="0.25"/>
+  <text x="1103" y="707" font-family="Arial, sans-serif" font-size="11" fill="#fcfaf8" text-anchor="middle">MongoDB</text>
+
+  <!-- Year -->
+  <text x="1178" y="742" font-family="Arial, sans-serif" font-size="12" fill="#bbad9e" text-anchor="end">2024</text>
+
+  <!-- ══ WARM SIDE OVERLAY ══ -->
+  <rect width="1200" height="750" fill="url(#warmOverlay)"/>
+
+  <!-- ══ VIGNETTE ══ -->
+  <rect width="1200" height="750" fill="url(#vignette)"/>
 </svg>
