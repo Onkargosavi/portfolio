@@ -1,7 +1,7 @@
 export const siteConfig = {
   brand: 'OG',
   name: 'Onkar Gosavi',
-  role: 'Backend Developer',
+  role: 'Full-Stack Developer',
   email: 'gosavionkar52@gmail.com',
   phone: '+91 9284928512',
   location: 'Pune, Maharashtra, India',

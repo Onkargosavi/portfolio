@@ -70,7 +70,7 @@ export default function About() {
             <div className="cn-about__rule cn-about__reveal" />
 
             <p className="cn-about__bio cn-about__reveal">
-              I'm a Backend Developer from Pune, India, passionate about building robust, scalable server-side systems. I specialise in Node.js, Express.js, MongoDB, and cloud deployments. I love turning complex problems into clean, efficient solutions — whether it's designing RESTful APIs, optimising database queries, or deploying containerised services on AWS.
+              I'm a Full-Stack Developer from Pune, India, passionate about building robust, scalable server-side systems. I specialise in Node.js, Express.js, MongoDB, and cloud deployments. I love turning complex problems into clean, efficient solutions — whether it's designing RESTful APIs, optimising database queries, or deploying containerised services on AWS.
             </p>
 
             <div className="cn-about__stats cn-about__reveal">

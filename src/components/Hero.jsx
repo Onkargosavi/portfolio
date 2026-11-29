@@ -45,6 +45,22 @@ function BrandIcon({ type }) {
           <path d="M6.8 11.6L5 16h2l.4-1.2h1.8L9.6 16h2L9.8 11.6H6.8zm.9 2l.6-1.8.6 1.8H7.7zm4.5-2l1.5 2.9 1.5-2.9h1.8L14.5 16h-1.8l-2.5-4.4h2zM18.5 15c-.6.7-1.5 1.1-2.5 1.1-2 0-3.5-1.5-3.5-3.5S14 9.1 16 9.1c1 0 1.9.4 2.5 1.1l-1 1c-.4-.4-.9-.6-1.5-.6-1.1 0-2 .9-2 2s.9 2 2 2c.6 0 1.1-.2 1.5-.6l1 1z"/>
         </svg>
       )
+    case 'javascript':
+      return (
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+          <path d="M8 17c.3.8 1 1.2 1.9 1.2 1 0 1.6-.5 1.6-1.4V12H9.3v4.7c0 .4-.2.6-.5.6-.3 0-.5-.2-.6-.5L8 17zm5.4-.2c.4.9 1.2 1.4 2.3 1.4 1.2 0 2-.6 2-1.6 0-.9-.5-1.3-1.5-1.7l-.5-.2c-.5-.2-.7-.3-.7-.6 0-.3.2-.4.5-.4.3 0 .5.1.7.4l1-.6c-.4-.7-1-.9-1.7-.9-1.1 0-1.8.6-1.8 1.5 0 .9.5 1.3 1.4 1.7l.5.2c.5.2.8.4.8.7 0 .3-.3.5-.7.5-.5 0-.8-.2-1-.7l-1 .3z"/>
+        </svg>
+      )
+    case 'redis':
+      return (
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <ellipse cx="12" cy="6" rx="9" ry="3"/>
+          <path d="M3 6v4c0 1.66 4.03 3 9 3s9-1.34 9-3V6" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+          <path d="M3 10v4c0 1.66 4.03 3 9 3s9-1.34 9-3v-4" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+          <path d="M3 14v4c0 1.66 4.03 3 9 3s9-1.34 9-3v-4" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+        </svg>
+      )
   }
 }
 
@@ -110,7 +126,7 @@ export default function Hero({ loaded }) {
             </h1>
 
             <p className="cn-hero__desc hero-anim">
-              Backend Developer specialising in Node.js, REST APIs, MongoDB, and scalable cloud deployments. Currently based in Pune, India.
+              Full-Stack Developer specialising in Node.js, REST APIs, MongoDB, and scalable cloud deployments. Currently based in Pune, India.
             </p>
 
             <div className="cn-hero__ctas hero-anim">
