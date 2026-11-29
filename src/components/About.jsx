@@ -70,8 +70,31 @@ export default function About() {
             <div className="cn-about__rule cn-about__reveal" />
 
             <p className="cn-about__bio cn-about__reveal">
-              I'm a Full-Stack Developer from Pune, India, passionate about building robust, scalable server-side systems. I specialise in Node.js, Express.js, MongoDB, and cloud deployments. I love turning complex problems into clean, efficient solutions � whether it's designing RESTful APIs, optimising database queries, or deploying containerised services on AWS.
+              I'm a Full-Stack Developer from Pune, India, passionate about building robust, scalable server-side systems. I specialise in Node.js, Express.js, MongoDB, and cloud deployments. I love turning complex problems into clean, efficient solutions — whether it's designing RESTful APIs, optimising database queries, or deploying containerised services on AWS.
             </p>
+
+            <div className="cn-about__details cn-about__reveal">
+              <div className="cn-about__edu">
+                <span className="cn-about__detail-label">EDUCATION · ’23 — ’27</span>
+                <p className="cn-about__edu-degree">
+                  B.Tech in Computer Science Engineering (GPA: 9.2)
+                </p>
+                <p className="cn-about__edu-school">
+                  SVERI’s College of Engineering, Pandharpur, Maharashtra
+                </p>
+              </div>
+
+              <div className="cn-about__langs">
+                <span className="cn-about__detail-label">LANGUAGES</span>
+                <div className="cn-about__lang-pills">
+                  {['English', 'Hindi', 'Marathi', 'Kannada', 'French'].map((lang) => (
+                    <span key={lang} className="cn-about__lang-pill">
+                      {lang}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
 
             <div className="cn-about__stats cn-about__reveal">
               {aboutStats.map((stat) => (

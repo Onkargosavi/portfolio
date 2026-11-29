@@ -142,19 +142,21 @@ export const showcaseCards = [
     bg: '#051937',
   },
   {
-    image: '/images/cert-sih-2026.svg',
-    alt: 'Smart India Hackathon (SIH) Internal 2026 — 2nd Runner Up',
-    bg: '#1c1916',
+    image: '/images/cert-codechef-ml.svg',
+    alt: 'CodeChef Certificate — Machine Learning',
+    link: '/certificates/codechef-ml.pdf',
+    bg: '#ffffff',
   },
   {
-    image: '/images/cert-apna-college.svg',
-    alt: 'Full-Stack Web Development Certification — Apna College',
-    bg: '#fcfaf8',
+    image: '/images/cert-codechef-webdev.svg',
+    alt: 'CodeChef Certificate — Web development - HTML/CSS/JS',
+    link: '/certificates/codechef-webdev.pdf',
+    bg: '#ffffff',
   },
   {
-    image: '/images/cert-mysql.svg',
-    alt: 'MySQL Certification — Nachiket Joshi Training',
-    bg: '#f4efe9',
+    image: '/images/cert-sih-2026.jpg',
+    alt: 'SVERI Internal Smart India Hackathon (SIH) 2026 — Runner-up Certificate',
+    bg: '#f5f5f5',
   },
 ]
 
