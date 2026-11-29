@@ -53,12 +53,12 @@ export const works = [
     link: '#contact',
   },
   {
-    id: 'kalm-interiors',
-    title: 'Kalm Interiors',
-    category: 'Web design',
+    id: 'ai-interview-agent',
+    title: 'AI Interview Agent',
+    category: 'MERN Stack & AI Platform',
     description:
-      'Building a calm visual identity inspired by natural materials, considered spaces, and understated interior expression.',
-    image: 'https://framerusercontent.com/images/d4oicSbZpiI5TDPTxa59ER4DM.png',
+      'An AI-powered mock interview platform built with MongoDB, Express, React, and Node.js featuring real-time voice/text Q&A, adaptive follow-up questions, and automated performance scoring.',
+    image: '/images/ai-interview-preview.svg',
     theme: 'light',
     link: '#contact',
   },
