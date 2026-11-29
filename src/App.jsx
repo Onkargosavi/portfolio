@@ -12,7 +12,6 @@ import About         from './components/About.jsx'
 import VisualStories from './components/VisualStories.jsx'
 import Process       from './components/Process.jsx'
 import Testimonials  from './components/Testimonials.jsx'
-import Pricing       from './components/Pricing.jsx'
 import FAQ           from './components/FAQ.jsx'
 import Footer        from './components/Footer.jsx'
 
@@ -61,7 +60,6 @@ export default function App() {
           <VisualStories />
           <Process />
           <Testimonials />
-          <Pricing />
           <FAQ />
         </main>
         <Footer />

@@ -125,36 +125,36 @@ export const aboutStats = [
 
 export const showcaseCards = [
   {
-    image: 'https://framerusercontent.com/images/j4QOGCcy12g8j40CJoquWoknQ3c.png',
-    alt: 'Editorial Brand Showcase',
+    image: '/images/cert-hackdavengers.jpg',
+    alt: 'HackDavengers 1.0 - 8HR Online Hackathon Certificate (Unstop / Devengers)',
+    bg: '#120808',
   },
   {
-    image: 'https://framerusercontent.com/images/SEOak8b7xQp3Iazq9VAGNE5Juxg.png',
-    alt: 'Luxe Digital Experience',
+    image: '/images/cert-google-cloud.svg',
+    alt: 'Google Cloud Career Launchpad — Computing Foundations Certificate',
+    link: '/certificates/arkoi4Ki.pdf',
+    bg: '#ffffff',
   },
   {
-    image: 'https://framerusercontent.com/images/oEGc0lf8afz6D421mUMovk6X1U.png',
-    alt: 'Noma House Interior Studio',
+    image: '/images/cert-ey-microsoft.svg',
+    alt: 'EY-Microsoft AI Skills Passport Certificate of Completion',
+    link: '/certificates/Certificate_401789_34_gj4zr.pdf',
+    bg: '#051937',
   },
   {
-    image: 'https://framerusercontent.com/images/7fYpObhloURtbQ9uCe9gWIINBVg.png',
-    alt: 'Seren Timeless Design',
+    image: '/images/cert-sih-2026.svg',
+    alt: 'Smart India Hackathon (SIH) Internal 2026 — 2nd Runner Up',
+    bg: '#1c1916',
   },
   {
-    image: 'https://framerusercontent.com/images/84M5sNg02mtc5DemtXXJ37RrU.png',
-    alt: 'Minimal Web Architecture',
+    image: '/images/cert-apna-college.svg',
+    alt: 'Full-Stack Web Development Certification — Apna College',
+    bg: '#fcfaf8',
   },
   {
-    image: 'https://framerusercontent.com/images/oMHKSeuur2IaUFL7C5bnzijvNvE.png',
-    alt: 'Veya Wellness Platform',
-  },
-  {
-    image: 'https://framerusercontent.com/images/NVnkeC9tzFL2VdpAsgVcVU4dcU.png',
-    alt: 'Digital Product Direction',
-  },
-  {
-    image: 'https://framerusercontent.com/images/vx0JnM05tlSZ1VV15xuuROuKs.png',
-    alt: 'Creative Brand Collateral',
+    image: '/images/cert-mysql.svg',
+    alt: 'MySQL Certification — Nachiket Joshi Training',
+    bg: '#f4efe9',
   },
 ]
 

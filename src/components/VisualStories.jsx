@@ -6,8 +6,8 @@ import './VisualStories.css'
 
 gsap.registerPlugin(ScrollTrigger)
 
-// Exact 6 cards used in Cannele's 3D orbital Showcase
-const CARDS = showcaseCards.slice(1, 7)
+// Exact 6 cards used in the 3D orbital Showcase
+const CARDS = showcaseCards.slice(0, 6)
 
 export default function VisualStories() {
   const wrapRef = useRef(null)
@@ -90,15 +90,15 @@ export default function VisualStories() {
     <section ref={wrapRef} className="cn-stories-wrap">
       <div className="cn-stories-sticky">
         <div ref={leftTextRef} className="cn-stories__word cn-stories__word--left">
-          VISUAL
+          VERIFIED
         </div>
 
         <div ref={rightTextRef} className="cn-stories__word cn-stories__word--right">
-          STORIES
+          CERTS
         </div>
 
         <p className="cn-stories__sub">
-          A curated selection of brand, web, and digital projects crafted with clarity and intention.
+          Verified certifications, hackathons, and technical credentials earned across cloud, AI, and full-stack engineering.
         </p>
 
         <div className="cn-stories__orbit">
@@ -108,8 +108,23 @@ export default function VisualStories() {
               ref={(el) => { cardRefs.current[i] = el }}
               className="cn-stories__card"
             >
-              <div className="cn-stories__card-inner">
-                <img src={card.image} alt={card.alt} loading="lazy" />
+              <div
+                className="cn-stories__card-inner"
+                style={card.bg ? { background: card.bg } : undefined}
+              >
+                {card.link ? (
+                  <a
+                    href={card.link}
+                    target="_blank"
+                    rel="noreferrer"
+                    title={`${card.alt} (Open PDF)`}
+                    className="cn-stories__card-link"
+                  >
+                    <img src={card.image} alt={card.alt} loading="lazy" />
+                  </a>
+                ) : (
+                  <img src={card.image} alt={card.alt} loading="lazy" />
+                )}
               </div>
             </div>
           ))}

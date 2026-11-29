@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="eyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#051937"/>
+      <stop offset="50%" style="stop-color:#0b3b75"/>
+      <stop offset="100%" style="stop-color:#04122b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tech Blue Frame -->
+  <rect width="1200" height="900" fill="url(#eyBg)"/>
+  <g stroke="#2980f2" stroke-width="1" opacity="0.25">
+    <circle cx="600" cy="450" r="460" fill="none"/>
+    <circle cx="600" cy="450" r="390" fill="none"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="750" x2="1200" y2="750"/>
+  </g>
+
+  <!-- Inner White Certificate -->
+  <rect x="64" y="76" width="1072" height="748" fill="#ffffff" stroke="#a0aab8" stroke-width="4"/>
+  <rect x="64" y="794" width="1072" height="30" fill="#c7cdd6"/>
+
+  <!-- EY Logo -->
+  <polygon points="115,128 185,108 185,119 115,138" fill="#FFE600"/>
+  <text x="115" y="176" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="#2E2E38">EY</text>
+  <text x="115" y="196" font-family="Arial, sans-serif" font-size="13" fill="#2E2E38">Building a better</text>
+  <text x="115" y="211" font-family="Arial, sans-serif" font-size="13" fill="#2E2E38">working world</text>
+
+  <!-- Microsoft Logo -->
+  <rect x="236" y="136" width="16" height="16" fill="#F25022"/>
+  <rect x="254" y="136" width="16" height="16" fill="#7FBA00"/>
+  <rect x="236" y="154" width="16" height="16" fill="#00A4EF"/>
+  <rect x="254" y="154" width="16" height="16" fill="#FFB900"/>
+  <text x="282" y="164" font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="#737373">Microsoft</text>
+
+  <!-- Certificate Body -->
+  <text x="600" y="324" font-family="Arial, sans-serif" font-size="48" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="2">CERTIFICATE</text>
+  <text x="600" y="374" font-family="Arial, sans-serif" font-size="32" font-weight="400" fill="#222222" text-anchor="middle">OF COMPLETION</text>
+  <text x="600" y="426" font-family="Arial, sans-serif" font-size="24" fill="#333333" text-anchor="middle">This is to certify that</text>
+  <text x="600" y="492" font-family="Arial, sans-serif" font-size="46" font-weight="800" fill="#111111" text-anchor="middle">Onkar Gosavi</text>
+  <text x="600" y="544" font-family="Arial, sans-serif" font-size="24" fill="#333333" text-anchor="middle">has successfully completed the course</text>
+  <text x="600" y="598" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#111111" text-anchor="middle">EY-Microsoft AI Skills Passport</text>
+  <text x="600" y="644" font-family="Arial, sans-serif" font-size="24" fill="#333333" text-anchor="middle">offered by EY and Microsoft</text>
+
+  <text x="600" y="732" font-family="Arial, sans-serif" font-size="14" fill="#444444" text-anchor="middle">Participant has completed both the general and employability sections and at least one of the employability sections</text>
+  <text x="600" y="754" font-family="Arial, sans-serif" font-size="14" fill="#444444" text-anchor="middle">covering Sustainability, Business &amp; Entrepreneurship, or Technology</text>
+</svg>

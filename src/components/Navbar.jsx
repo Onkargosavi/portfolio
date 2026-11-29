@@ -36,13 +36,19 @@ export default function Navbar({ loaded }) {
     <header className={`cn-nav ${scrolled ? 'cn-nav--scrolled' : ''} ${loaded ? 'cn-nav--loaded' : ''}`}>
       <div className="container cn-nav__inner">
         <a href="#hero" className="cn-nav__brand" onClick={(e) => scrollTo(e, '#hero')}>
-          <img
-            src={siteConfig.logoSvg}
-            alt="Cannele"
-            width="22"
-            height="22"
-            className="cn-nav__logo"
-          />
+          {siteConfig.logoSvg ? (
+            <img
+              src={siteConfig.logoSvg}
+              alt={siteConfig.brand}
+              width="22"
+              height="22"
+              className="cn-nav__logo"
+            />
+          ) : (
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" className="cn-nav__logo" aria-hidden="true">
+              <path d="M12 2L13.8 8.2L19.1 4.9L15.8 10.2L22 12L15.8 13.8L19.1 19.1L13.8 15.8L12 22L10.2 15.8L4.9 19.1L8.2 13.8L2 12L8.2 10.2L4.9 4.9L10.2 8.2L12 2Z" />
+            </svg>
+          )}
           <span className="cn-nav__brand-name">{siteConfig.brand}</span>
         </a>
 

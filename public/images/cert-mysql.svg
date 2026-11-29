@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <rect width="1200" height="900" fill="#f4efe9"/>
+  <rect x="42" y="42" width="1116" height="816" rx="18" fill="#ffffff" stroke="#8f7d6a" stroke-width="3"/>
+
+  <!-- Top accent -->
+  <rect x="42" y="42" width="1116" height="18" fill="#bbad9e"/>
+
+  <text x="600" y="148" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#8f7d6a" text-anchor="middle" letter-spacing="3">NACHIKET JOSHI TRAINING</text>
+  <text x="600" y="212" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#1c1916" text-anchor="middle">MySQL Certification</text>
+
+  <rect x="330" y="240" width="540" height="46" rx="23" fill="#1c1916"/>
+  <text x="600" y="270" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#fcfaf8" text-anchor="middle">“Be Queryous: Case-Based Learning”</text>
+
+  <text x="600" y="366" font-family="Arial, sans-serif" font-size="23" fill="#6f655c" text-anchor="middle">This certificate is proudly presented to</text>
+  <text x="600" y="444" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#1c1916" text-anchor="middle">Onkar Gosavi</text>
+  <line x1="340" y1="474" x2="860" y2="474" stroke="#bbad9e" stroke-width="2"/>
+
+  <text x="600" y="542" font-family="Arial, sans-serif" font-size="23" fill="#3c3732" text-anchor="middle">For mastering relational database design, complex SQL joins,</text>
+  <text x="600" y="578" font-family="Arial, sans-serif" font-size="23" fill="#3c3732" text-anchor="middle">aggregations, indexing, and real-world case-based querying.</text>
+
+  <!-- Database Seal -->
+  <circle cx="600" cy="696" r="46" fill="#bbad9e" fill-opacity="0.25" stroke="#8f7d6a" stroke-width="2"/>
+  <text x="600" y="704" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#1c1916" text-anchor="middle">SQL</text>
+
+  <text x="110" y="794" font-family="Arial, sans-serif" font-size="18" fill="#6f655c">Nachiket Joshi Training</text>
+  <text x="1090" y="794" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1c1916" text-anchor="end">Database Engineering</text>
+</svg>
