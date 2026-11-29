@@ -6,38 +6,43 @@ import './Hero.css'
 
 function BrandIcon({ type }) {
   switch (type) {
-    case 'codify':
+    case 'nodejs':
       return (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 2L3 7v10l9 5 9-5V7l-9-5zm0 2.3L18.6 8 12 11.7 5.4 8 12 4.3zM5 9.8l6 3.3v6.6l-6-3.3V9.8zm8 9.9v-6.6l6-3.3v6.6l-6 3.3z" />
+          <path d="M12 1.85L3 6.57v10.86l9 4.72 9-4.72V6.57L12 1.85zm0 2.3L18.6 7.5 12 11.15 5.4 7.5 12 4.15zM5 9.4l6 3.15v6.3L5 15.7V9.4zm8 9.45v-6.3l6-3.15v6.3l-6 3.15z"/>
         </svg>
       )
-    case 'flowboard':
+    case 'react':
       return (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-          <rect x="3" y="4" width="8" height="7" rx="1.5" />
-          <rect x="13" y="4" width="8" height="4" rx="1.5" />
-          <rect x="3" y="13" width="8" height="7" rx="1.5" />
-          <rect x="13" y="10" width="8" height="10" rx="1.5" />
+          <circle cx="12" cy="12" r="2.5"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4" fill="none" stroke="currentColor" strokeWidth="1.5" transform="rotate(60 12 12)"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4" fill="none" stroke="currentColor" strokeWidth="1.5" transform="rotate(120 12 12)"/>
         </svg>
       )
-    case 'agentify':
+    case 'mongodb':
       return (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M4 17l7-11h3L7 17H4zm6 0l7-11h3l-7 11h-3z" />
+          <path d="M12 2C9 2 7 6 7 10c0 2.5 1 4.5 2.5 5.8L12 22l2.5-6.2C16 14.5 17 12.5 17 10c0-4-2-8-5-8z"/>
         </svg>
       )
-    case 'todofusion':
+    case 'express':
       return (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M5 5h14v14h-3.5V10.5L7.5 18.5 5 16l8-8H5V5z" />
+          <path d="M3 8h18v2H3zm0 6h12v2H3z"/>
         </svg>
       )
-    case 'identify':
-    default:
+    case 'docker':
       return (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z" />
+          <path d="M13 5h2v2h-2zm-3 0h2v2h-2zm-3 0h2v2H7zm3 3h2v2h-2zm-3 0h2v2H7zm-3 0h2v2H4zm3 3h2v2H7zm-3 0h2v2H4zm6 0h2v2h-2zm7-2c-.3-2-2-3.5-4-3.5-.6 0-1.2.1-1.7.4C10.8 4.3 9.5 3 8 3c-2.2 0-4 1.8-4 4H3c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h18l-1-5z"/>
+        </svg>
+      )
+    case 'aws':
+      return (
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M6.8 11.6L5 16h2l.4-1.2h1.8L9.6 16h2L9.8 11.6H6.8zm.9 2l.6-1.8.6 1.8H7.7zm4.5-2l1.5 2.9 1.5-2.9h1.8L14.5 16h-1.8l-2.5-4.4h2zM18.5 15c-.6.7-1.5 1.1-2.5 1.1-2 0-3.5-1.5-3.5-3.5S14 9.1 16 9.1c1 0 1.9.4 2.5 1.1l-1 1c-.4-.4-.9-.6-1.5-.6-1.1 0-2 .9-2 2s.9 2 2 2c.6 0 1.1-.2 1.5-.6l1 1z"/>
         </svg>
       )
   }
@@ -105,7 +110,7 @@ export default function Hero({ loaded }) {
             </h1>
 
             <p className="cn-hero__desc hero-anim">
-              I design refined brands, websites, and interfaces for ambitious founders and creative teams.
+              Backend Developer specialising in Node.js, REST APIs, MongoDB, and scalable cloud deployments. Currently based in Pune, India.
             </p>
 
             <div className="cn-hero__ctas hero-anim">
@@ -152,7 +157,7 @@ export default function Hero({ loaded }) {
               </ul>
 
               <div className="cn-hero__signature">
-                <img src={siteConfig.signatureSvg} alt="Calenne signature" />
+                <span style={{fontFamily:"Georgia,serif",fontSize:"1.6rem",fontStyle:"italic",letterSpacing:"-0.03em",color:"var(--text)"}}>Onkar Gosavi</span>
               </div>
             </div>
           </div>
@@ -160,7 +165,7 @@ export default function Hero({ loaded }) {
 
         {/* Logo Cloud */}
         <div className="cn-hero__logos hero-anim">
-          <div className="cn-hero__logos-label">TRUSTED BY CREATIVE TEAMS</div>
+          <div className="cn-hero__logos-label">MY TECH STACK</div>
           <div className="cn-hero__logos-divider" />
           <div className="cn-hero__logos-row">
             {trustedLogos.map((logo) => (

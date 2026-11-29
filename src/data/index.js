@@ -1,13 +1,17 @@
 export const siteConfig = {
-  brand: 'Cannele',
-  name: 'Calenne',
-  email: 'hello@calenne.design',
-  logoSvg: 'https://framerusercontent.com/images/00xzf9QosY7r8mJZLQ6bqtuYlo.svg',
-  signatureSvg: 'https://framerusercontent.com/images/Yk88tdG92mL6jUY98eGK99xAWc.svg',
+  brand: 'OG',
+  name: 'Onkar Gosavi',
+  role: 'Backend Developer',
+  email: 'gosavionkar52@gmail.com',
+  phone: '+91 9284928512',
+  location: 'Pune, Maharashtra, India',
+  github: 'https://github.com/Onkargosavi',
+  linkedin: 'https://linkedin.com/in/onkar-gosavii',
+  logoSvg: null,
+  signatureSvg: null,
   heroImage: '/images/hero-portrait.jpg',
   aboutImage: '/images/about-portrait.jpg',
-  starSvg: 'https://framerusercontent.com/images/SV8MHFQbB8JmM6njLtMfaMSjcSI.svg',
-  avatarImage: 'https://framerusercontent.com/images/F7xKBZD13OAZS7v2lY0Dm198.png',
+  avatarImage: '/images/about-portrait.jpg',
 }
 
 export const navLinks = [
@@ -19,11 +23,12 @@ export const navLinks = [
 ]
 
 export const trustedLogos = [
-  { name: 'Codify', icon: 'codify' },
-  { name: 'Flowboard', icon: 'flowboard' },
-  { name: 'Agentify', icon: 'agentify' },
-  { name: 'TodoFusion', icon: 'todofusion' },
-  { name: 'Identify', icon: 'identify' },
+  { name: 'Node.js', icon: 'nodejs' },
+  { name: 'React', icon: 'react' },
+  { name: 'MongoDB', icon: 'mongodb' },
+  { name: 'Express', icon: 'express' },
+  { name: 'Docker', icon: 'docker' },
+  { name: 'AWS', icon: 'aws' },
 ]
 
 export const works = [
@@ -82,40 +87,40 @@ export const works = [
 export const services = [
   {
     number: '01',
-    title: 'Brand identity',
-    desc: 'Distinctive visual systems built to make your brand feel clear, consistent, and memorable.',
-    tags: ['Brand strategy', 'Logo system', 'Visual identity'],
+    title: 'Backend Development',
+    desc: 'Robust, scalable server-side systems built with Node.js and Express — REST APIs, authentication, rate limiting, middleware, and production-ready architecture.',
+    tags: ['Node.js', 'Express.js', 'REST APIs'],
   },
   {
     number: '02',
-    title: 'Web design',
-    desc: 'Thoughtful websites shaped around strong structure, refined visuals, and intuitive user experiences.',
-    tags: ['UX direction', 'UI design', 'Responsive design'],
+    title: 'Full-Stack Web Apps',
+    desc: 'End-to-end web applications with React frontends and Node.js backends, fully responsive and performance-optimised for real-world use.',
+    tags: ['React.js', 'Full-Stack', 'Responsive UI'],
   },
   {
     number: '03',
-    title: 'Framer development',
-    desc: 'Responsive, polished websites developed in Framer with smooth interactions and easy-to-manage content.',
-    tags: ['Framer build', 'CMS setup', 'Motion design'],
+    title: 'Database Design',
+    desc: 'Efficient data modelling and query optimisation using MongoDB and MySQL — schema design, indexing strategies, and aggregation pipelines.',
+    tags: ['MongoDB', 'MySQL', 'Data Modelling'],
   },
   {
     number: '04',
-    title: 'Creative direction',
-    desc: 'A cohesive visual direction that brings every image, layout, and design decision into one clear vision.',
-    tags: ['Art direction', 'Campaign visuals', 'Content direction'],
+    title: 'DevOps & Deployment',
+    desc: 'Containerised deployments with Docker, CI/CD pipeline configuration, and cloud hosting on AWS and VPS environments.',
+    tags: ['Docker', 'AWS', 'CI/CD'],
   },
   {
     number: '05',
-    title: 'Design systems',
-    desc: 'Flexible design foundations that keep your brand and digital products consistent as they grow.',
-    tags: ['UI library', 'Component system', 'Design documentation'],
+    title: 'API Integration',
+    desc: 'Seamless third-party integrations — payment gateways (Razorpay), OAuth, SMS/email services, and webhook event handling.',
+    tags: ['Razorpay', 'OAuth2', 'Webhooks'],
   },
 ]
 
 export const aboutStats = [
-  { value: 8, suffix: '+', label: 'Years of experience' },
-  { value: 40, suffix: '+', label: 'Projects completed' },
-  { value: 12, suffix: '+', label: 'Countries reached' },
+  { value: 2, suffix: '+', label: 'Years of experience' },
+  { value: 10, suffix: '+', label: 'Projects completed' },
+  { value: 5, suffix: '+', label: 'Technologies mastered' },
 ]
 
 export const showcaseCards = [
@@ -156,26 +161,26 @@ export const showcaseCards = [
 export const approachSteps = [
   {
     number: '01',
-    title: 'Discover',
-    desc: 'Understanding your goals, audience, challenges, and the direction the project needs to take.',
+    title: 'Understand',
+    desc: 'Deep-diving into your requirements, tech stack constraints, business logic, and user needs before writing a single line of code.',
     image: 'https://framerusercontent.com/images/d1tVFBsSBaUbdc1QOHNn0GzihaQ.png',
   },
   {
     number: '02',
-    title: 'Define',
-    desc: 'Shaping a clear strategy, structure, and visual direction before design begins.',
+    title: 'Architect',
+    desc: 'Designing the system architecture — API contracts, database schema, service layers, and security boundaries — before implementation.',
     image: 'https://framerusercontent.com/images/O1zgURSURW9cxAiJiDiB0CumnB8.png',
   },
   {
     number: '03',
-    title: 'Create',
-    desc: 'Turning the direction into a refined brand identity, website, or digital experience.',
+    title: 'Develop',
+    desc: 'Building clean, modular, and well-documented code using industry best practices, TDD where applicable, and Git-based workflows.',
     image: 'https://framerusercontent.com/images/R0GhL5M0gJm5wslVhZcwixMQw.png',
   },
   {
     number: '04',
-    title: 'Deliver',
-    desc: 'Polishing every detail and preparing a complete, ready-to-use result.',
+    title: 'Optimise',
+    desc: 'Performance profiling, query optimisation, load testing, and production hardening before every deployment.',
     image: 'https://framerusercontent.com/images/3FCNSoFmE51oH7J0UEJv87cc.png',
   },
 ]
@@ -244,23 +249,23 @@ export const pricingTiers = [
 
 export const faqItems = [
   {
-    q: 'How do I submit a design request?',
-    a: 'You can reach out directly via the contact section or email hello@calenne.design with a brief overview of your project, timeline, and goals. We will schedule a short discovery call to align on scope.',
+    q: 'What technologies do you work with?',
+    a: 'I specialise in Node.js, Express.js, React.js, MongoDB, MySQL, Docker, and AWS. I also work with REST APIs, OAuth2, Razorpay payment integration, and CI/CD pipelines.',
+  },
+  {
+    q: 'Are you available for freelance projects?',
+    a: 'Yes! I am currently open for freelance backend and full-stack projects. Reach out via the contact form or email me at gosavionkar52@gmail.com and I will respond within 24 hours.',
   },
   {
     q: 'What is your typical project timeline?',
-    a: 'Essential website or brand projects typically take 7–10 business days, while full Signature brand identity and multi-page digital experiences take 14–21 business days.',
+    a: 'Simple API or backend services typically take 1–2 weeks. Full-stack web applications with dashboard, authentication, and integrations take 3–6 weeks depending on scope.',
   },
   {
-    q: 'Do you offer both design and Framer development?',
-    a: 'Yes. Every website project can include end-to-end UX/UI design as well as responsive Framer development, CMS setup, and custom motion interactions.',
+    q: 'Do you work on existing codebases?',
+    a: 'Absolutely. I am comfortable picking up existing projects, refactoring legacy code, adding new features, or fixing performance bottlenecks in live production systems.',
   },
   {
-    q: 'How many revision rounds are included?',
-    a: 'The Essential package includes 2 structured revision rounds and the Signature package includes 3 revision rounds to ensure every detail feels right.',
-  },
-  {
-    q: 'Can we customize a package for a larger scope?',
-    a: 'Absolutely. If your project requires custom web apps, ongoing creative direction, or a tailored design system, use the Request a quote option for a bespoke proposal.',
+    q: 'Can you help with deployment and DevOps?',
+    a: 'Yes. I set up Docker containerisation, configure NGINX, manage cloud deployments on AWS EC2/S3, and establish CI/CD pipelines using GitHub Actions.',
   },
 ]

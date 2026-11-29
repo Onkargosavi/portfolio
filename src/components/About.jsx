@@ -64,13 +64,13 @@ export default function About() {
           <div className="cn-about__content">
             <p className="cn-about__eyebrow cn-about__reveal">About {siteConfig.name}</p>
             <h2 className="serif-heading cn-about__title cn-about__reveal">
-              A thoughtful approach<br />to every detail.
+              Engineering that scales,<br />code that lasts.
             </h2>
 
             <div className="cn-about__rule cn-about__reveal" />
 
             <p className="cn-about__bio cn-about__reveal">
-              I'm an independent designer focused on building clear, refined brands and digital experiences. My approach combines thoughtful strategy, strong visual direction, and careful attention to detail.
+              I'm a Backend Developer from Pune, India, passionate about building robust, scalable server-side systems. I specialise in Node.js, Express.js, MongoDB, and cloud deployments. I love turning complex problems into clean, efficient solutions — whether it's designing RESTful APIs, optimising database queries, or deploying containerised services on AWS.
             </p>
 
             <div className="cn-about__stats cn-about__reveal">

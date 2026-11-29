@@ -41,10 +41,10 @@ export default function Services() {
             <h2 className="serif-heading cn-services__title">
               <span className="cn-services__title-muted">What I do</span>
               <br />
-              Services shaped around clarity
+              Services shaped around your stack
             </h2>
             <p className="cn-services__desc">
-              From identity to digital experience, each service is crafted to create clear, meaningful and lasting impact.
+              From backend APIs to full-stack deployments — every service delivered with clean code, solid architecture, and production-grade reliability.
             </p>
           </div>
 

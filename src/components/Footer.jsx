@@ -85,7 +85,7 @@ export default function Footer() {
                 <textarea
                   id="cn-msg"
                   rows={3}
-                  placeholder="Tell me about your timeline and goals..."
+                  placeholder="Tell me about your project, tech stack, and timeline..."
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                   required
@@ -111,13 +111,7 @@ export default function Footer() {
           {/* Bottom Bar */}
           <div className="cn-footer__bottom">
             <div className="cn-footer__brand">
-              <img
-                src={siteConfig.logoSvg}
-                alt={siteConfig.brand}
-                width="20"
-                height="20"
-                className="cn-footer__logo"
-              />
+              <span style={{fontFamily:"Georgia,serif",fontSize:"1.1rem",fontStyle:"italic",color:"var(--text-light)"}}>OG</span>
               <span>{siteConfig.brand}</span>
             </div>
 
@@ -130,15 +124,15 @@ export default function Footer() {
             </nav>
 
             <div className="cn-footer__socials">
-              <a href="https://x.com" target="_blank" rel="noreferrer">X</a>
-              <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="https://github.com/Onkargosavi" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://linkedin.com/in/onkar-gosavii" target="_blank" rel="noreferrer">Email</a>
+              <a href="https://gosavionkar52@gmail.com" target="_blank" rel="noreferrer">Email</a>
             </div>
           </div>
 
           <div className="cn-footer__copy">
             <span>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</span>
-            <span>Crafted with clarity</span>
+            <span>Built with Node.js &amp; React</span>
           </div>
         </div>
       </footer>
