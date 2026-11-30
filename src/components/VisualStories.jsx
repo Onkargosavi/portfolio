@@ -6,8 +6,8 @@ import './VisualStories.css'
 
 gsap.registerPlugin(ScrollTrigger)
 
-// Exact 6 cards used in the 3D orbital Showcase
-const CARDS = showcaseCards.slice(0, 6)
+// All certificate cards used in the 3D orbital Showcase
+const CARDS = showcaseCards
 
 export default function VisualStories() {
   const wrapRef = useRef(null)

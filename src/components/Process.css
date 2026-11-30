@@ -81,23 +81,113 @@
   margin: 0 auto 28px;
 }
 
-.cn-step-card__media {
+.cn-tool-box {
+  position: relative;
   width: 100%;
-  aspect-ratio: 1 / 1.05;
-  border-radius: 14px;
+  min-height: 260px;
+  border-radius: 16px;
+  padding: 20px;
   overflow: hidden;
-  background: var(--bg-card);
+  display: flex;
+  align-items: flex-start;
+  transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease);
 }
 
-.cn-step-card__media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.65s var(--ease);
+.cn-tool-box--light {
+  background: #f4efe9;
+  border: 1px solid var(--border);
+  color: var(--text);
 }
 
-.cn-step-card:hover .cn-step-card__media img {
-  transform: scale(1.04);
+.cn-tool-box--dark {
+  background: #1c1916;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--text-light);
+}
+
+.cn-tool-box--taupe {
+  background: #dfd5c9;
+  border: 1px solid rgba(28, 25, 22, 0.1);
+  color: var(--text);
+}
+
+.cn-tool-box__glow {
+  position: absolute;
+  inset: -40%;
+  background: radial-gradient(circle at 30% 20%, rgba(187, 173, 158, 0.28), transparent 55%);
+  opacity: 0;
+  transition: opacity 0.5s var(--ease), transform 0.7s var(--ease);
+  pointer-events: none;
+}
+
+.cn-step-card:hover .cn-tool-box {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 48px rgba(28, 25, 22, 0.12);
+}
+
+.cn-step-card:hover .cn-tool-box__glow {
+  opacity: 1;
+  transform: translate(8%, 8%);
+}
+
+.cn-tool-box__pills {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cn-tool-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 999px;
+  line-height: 1.2;
+  transition: transform 0.25s var(--ease), background 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+  animation: cnToolFloat 4.5s ease-in-out infinite;
+  animation-delay: var(--pill-delay, 0s);
+}
+
+.cn-tool-box--light .cn-tool-pill,
+.cn-tool-box--taupe .cn-tool-pill {
+  background: rgba(252, 250, 248, 0.85);
+  border: 1px solid rgba(28, 25, 22, 0.1);
+  color: var(--text);
+}
+
+.cn-tool-box--dark .cn-tool-pill {
+  background: rgba(252, 250, 248, 0.08);
+  border: 1px solid rgba(252, 250, 248, 0.14);
+  color: var(--text-light);
+}
+
+.cn-tool-pill:hover {
+  transform: translateY(-3px) scale(1.04);
+}
+
+.cn-tool-box--light .cn-tool-pill:hover,
+.cn-tool-box--taupe .cn-tool-pill:hover {
+  background: var(--bg-dark);
+  border-color: var(--bg-dark);
+  color: var(--text-light);
+}
+
+.cn-tool-box--dark .cn-tool-pill:hover {
+  background: var(--bg-taupe);
+  border-color: var(--bg-taupe);
+  color: var(--bg-dark);
+}
+
+@keyframes cnToolFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
 }
 
 @media (max-width: 1024px) {

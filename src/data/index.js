@@ -158,32 +158,41 @@ export const showcaseCards = [
     alt: 'SVERI Internal Smart India Hackathon (SIH) 2026 — Runner-up Certificate',
     bg: '#f5f5f5',
   },
+  {
+    image: '/images/cert-anthropic-vertex.jpg',
+    alt: 'Anthropic Certificate of Completion — Claude with Google Vertex AI',
+    bg: '#c8d6d0',
+  },
 ]
 
 export const approachSteps = [
   {
     number: '01',
-    title: 'Understand',
-    desc: 'Deep-diving into your requirements, tech stack constraints, business logic, and user needs before writing a single line of code.',
-    image: 'https://framerusercontent.com/images/d1tVFBsSBaUbdc1QOHNn0GzihaQ.png',
+    title: 'Languages & Frameworks',
+    desc: 'Core languages and full-stack frameworks I use to build responsive interfaces and scalable APIs.',
+    tone: 'light',
+    tools: ['Java', 'JavaScript', 'TypeScript', 'Node.js', 'Express.js', 'React.js', 'Redux', 'Next.js'],
   },
   {
     number: '02',
-    title: 'Architect',
-    desc: 'Designing the system architecture — API contracts, database schema, service layers, and security boundaries — before implementation.',
-    image: 'https://framerusercontent.com/images/O1zgURSURW9cxAiJiDiB0CumnB8.png',
+    title: 'Databases & Cloud',
+    desc: 'Data stores, vector search, object storage, and CI/CD infrastructure for production workloads.',
+    tone: 'dark',
+    tools: ['PostgreSQL', 'MongoDB', 'Redis', 'pgvector', 'Prisma', 'AWS (S3, EC2)', 'Cloudflare R2', 'Docker', 'Jenkins', 'CI/CD'],
   },
   {
     number: '03',
-    title: 'Develop',
-    desc: 'Building clean, modular, and well-documented code using industry best practices, TDD where applicable, and Git-based workflows.',
-    image: 'https://framerusercontent.com/images/R0GhL5M0gJm5wslVhZcwixMQw.png',
+    title: 'Architecture & Messaging',
+    desc: 'Distributed patterns, async queues, caching, and traffic protection for resilient backends.',
+    tone: 'taupe',
+    tools: ['Microservices', 'RESTful API Design', 'System Design', 'OOP', 'Apache Kafka', 'RabbitMQ', 'BullMQ', 'Event-Driven', 'Caching', 'Rate Limiting'],
   },
   {
     number: '04',
-    title: 'Optimise',
-    desc: 'Performance profiling, query optimisation, load testing, and production hardening before every deployment.',
-    image: 'https://framerusercontent.com/images/3FCNSoFmE51oH7J0UEJv87cc.png',
+    title: 'Tools, Testing & APIs',
+    desc: 'Testing frameworks, API docs, query tuning, and third-party communication integrations.',
+    tone: 'light',
+    tools: ['Git', 'GitHub', 'Postman', 'Swagger', 'JUnit', 'Agile/Scrum', 'SQL Optimization', 'Razorpay', 'Render', 'Vercel', 'WhatsApp Cloud API', 'Instagram Graph API', 'Google Maps API', 'Resend'],
   },
 ]
 

@@ -23,6 +23,21 @@ export default function Process() {
           once: true,
         },
       })
+
+      gsap.from('.cn-tool-pill', {
+        scale: 0.86,
+        y: 12,
+        opacity: 0,
+        duration: 0.45,
+        stagger: { amount: 0.7, from: 'start' },
+        ease: 'back.out(1.4)',
+        clearProps: 'transform',
+        scrollTrigger: {
+          trigger: '.cn-process__grid',
+          start: 'top 76%',
+          once: true,
+        },
+      })
     }, sectionRef)
 
     return () => ctx.revert()
@@ -34,16 +49,16 @@ export default function Process() {
         <div className="cn-process__header">
           <div>
             <div className="eyebrow-row">
-              <span className="eyebrow">MY APPROACH</span>
+              <span className="eyebrow">TOOLS &amp; STACK</span>
               <span className="eyebrow-line" />
             </div>
             <h2 className="serif-heading cn-process__title">
-              A clear path from<br />idea to outcome.
+              Tools I use across<br />every layer.
             </h2>
           </div>
 
           <p className="cn-process__subtitle">
-            A structured, collaborative process that keeps every step intentional and every detail meaningful.
+            From core languages and databases to event-driven messaging, testing, and cloud deployments — my production toolkit.
           </p>
         </div>
 
@@ -60,8 +75,19 @@ export default function Process() {
                 <h3 className="cn-step-card__title">{step.title}</h3>
                 <p className="cn-step-card__desc">{step.desc}</p>
                 <div className="cn-step-card__dot" aria-hidden="true" />
-                <div className="cn-step-card__media">
-                  <img src={step.image} alt={step.title} loading="lazy" />
+                <div className={`cn-tool-box cn-tool-box--${step.tone || 'light'}`}>
+                  <div className="cn-tool-box__glow" aria-hidden="true" />
+                  <div className="cn-tool-box__pills">
+                    {(step.tools || []).map((tool, idx) => (
+                      <span
+                        key={tool}
+                        className="cn-tool-pill"
+                        style={{ '--pill-delay': `${idx * 0.08}s` }}
+                      >
+                        {tool}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </article>
             ))}
