@@ -65,11 +65,10 @@ export default function Process() {
         <div className="cn-process__timeline-wrap">
           <div className="cn-process__line" aria-hidden="true" />
           <div className="cn-process__grid">
-            {approachSteps.map((step, i) => (
+            {approachSteps.map((step) => (
               <article
                 key={step.number}
                 className="cn-step-card"
-                style={{ '--step-offset': `${i * 22}px` }}
               >
                 <span className="cn-step-card__num">{step.number}</span>
                 <h3 className="cn-step-card__title">{step.title}</h3>

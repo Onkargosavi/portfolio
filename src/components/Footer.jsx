@@ -1,21 +1,9 @@
-import React, { useState } from 'react'
-import { ArrowUpRight, Send, CheckCircle2, FileText } from 'lucide-react'
+import React from 'react'
+import { ArrowUpRight, FileText, MapPin, Phone } from 'lucide-react'
 import { navLinks, siteConfig } from '../data/index.js'
 import './Footer.css'
 
 export default function Footer() {
-  const [form, setForm] = useState({ name: '', email: '', message: '' })
-  const [sent, setSent] = useState(false)
-
-  const handleSubmit = (e) => {
-    e.preventDefault()
-    setSent(true)
-    setTimeout(() => {
-      setSent(false)
-      setForm({ name: '', email: '', message: '' })
-    }, 3500)
-  }
-
   return (
     <div id="contact" className="cn-footer-wrap">
       {/* Inverted Organic Notch Transition (#fcfaf8 -> #1c1916) */}
@@ -64,60 +52,12 @@ export default function Footer() {
                   <span>Resume (PDF)</span>
                   <ArrowUpRight size={15} />
                 </a>
+                <span className="cn-footer__mail-pill cn-footer__location-pill">
+                  <MapPin size={15} />
+                  <span>Pandharpur, Maharashtra</span>
+                </span>
               </div>
             </div>
-
-            <form className="cn-footer__form" onSubmit={handleSubmit}>
-              <div className="cn-footer__field">
-                <label htmlFor="cn-name">Name</label>
-                <input
-                  id="cn-name"
-                  type="text"
-                  placeholder="Your name"
-                  value={form.name}
-                  onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  required
-                />
-              </div>
-
-              <div className="cn-footer__field">
-                <label htmlFor="cn-email">Email</label>
-                <input
-                  id="cn-email"
-                  type="email"
-                  placeholder="you@company.com"
-                  value={form.email}
-                  onChange={(e) => setForm({ ...form, email: e.target.value })}
-                  required
-                />
-              </div>
-
-              <div className="cn-footer__field">
-                <label htmlFor="cn-msg">Inquiry</label>
-                <textarea
-                  id="cn-msg"
-                  rows={3}
-                  placeholder="Write your inquiry or message..."
-                  value={form.message}
-                  onChange={(e) => setForm({ ...form, message: e.target.value })}
-                  required
-                />
-              </div>
-
-              <button type="submit" className="btn-inverse cn-footer__submit">
-                {sent ? (
-                  <>
-                    <CheckCircle2 size={15} />
-                    <span>Message received</span>
-                  </>
-                ) : (
-                  <>
-                    <span>Send inquiry</span>
-                    <Send size={14} />
-                  </>
-                )}
-              </button>
-            </form>
           </div>
 
           {/* Bottom Bar */}
@@ -138,15 +78,27 @@ export default function Footer() {
             </nav>
 
             <div className="cn-footer__socials">
-              <a href={siteConfig.github} target="_blank" rel="noreferrer">GitHub</a>
-              <a href={siteConfig.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
-              <a href="tel:+917796525302">+91 7796525302</a>
+              <a href={siteConfig.github} target="_blank" rel="noreferrer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33c.85 0 1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href={siteConfig.linkedin} target="_blank" rel="noreferrer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="tel:+917796525302">
+                <Phone size={14} />
+                <span>+91 7796525302</span>
+              </a>
             </div>
           </div>
 
           <div className="cn-footer__copy">
             <span>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</span>
-            <span>Built with Node.js &amp; React</span>
           </div>
         </div>
       </footer>

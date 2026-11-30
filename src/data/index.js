@@ -4,7 +4,7 @@ export const siteConfig = {
   role: 'Full-Stack Developer',
   email: 'gosavionkar52@gmail.com',
   phone: '+91 9284928512',
-  location: 'Pune, Maharashtra, India',
+  location: 'Pandharpur, Maharashtra, India',
   github: 'https://github.com/Onkargosavi',
   linkedin: 'https://linkedin.com/in/onkar-gosavii',
   logoSvg: null,
@@ -198,7 +198,7 @@ export const approachSteps = [
 
 export const testimonials = [
   {
-    quote: 'Calenne brought clarity to a project that initially felt scattered. Every decision felt intentional.',
+    quote: 'Onkar brought clarity to a project that initially felt scattered. Every decision felt intentional.',
     name: 'Maya Chen',
     role: 'Founder, Aurès',
     avatar: 'https://framerusercontent.com/images/F7xKBZD13OAZS7v2lY0Dm198.png',
@@ -212,14 +212,14 @@ export const testimonials = [
     link: 'https://x.com',
   },
   {
-    quote: 'Working with Calenne was seamless from start to finish. Every detail felt intentional and carefully considered. Calenne brought clarity and creativity to our brand. The result feels timeless and uniquely ours.',
+    quote: 'Working with Onkar was seamless from start to finish. Every detail felt intentional and carefully considered. Onkar brought clarity and creativity to our platform.',
     name: 'James Carter',
     role: 'Agentify',
     avatar: 'https://framerusercontent.com/images/ixWf089F3rJqChwcNUbdgfma0Y.png',
     link: 'https://x.com',
   },
   {
-    quote: 'From the very beginning, the entire process felt smooth, clear, and genuinely collaborative. Professional, thoughtful, and incredibly reliable. I highly recommend working with Calenne.',
+    quote: 'From the very beginning, the entire process felt smooth, clear, and genuinely collaborative. Professional, thoughtful, and incredibly reliable. I highly recommend working with Onkar.',
     name: 'Maya Patel',
     role: 'Identify',
     avatar: 'https://framerusercontent.com/images/F7xKBZD13OAZS7v2lY0Dm198.png',
