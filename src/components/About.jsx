@@ -24,51 +24,68 @@ export default function About() {
         },
       })
 
-      // Animated stat cards + counters
+      // Animated stat cards + step-by-step count-up (1 -> target) when clearly in view
       gsap.from('.cn-about__stat', {
         y: 24,
         scale: 0.92,
         opacity: 0,
-        duration: 0.7,
-        stagger: 0.14,
+        duration: 0.65,
+        stagger: 0.12,
         ease: 'back.out(1.6)',
         clearProps: 'transform',
         scrollTrigger: {
           trigger: '.cn-about__stats',
-          start: 'top 90%',
+          start: 'top 82%',
           once: true,
         },
       })
-
-      const nums = gsap.utils.toArray('.cn-about__stat-num')
-      nums.forEach((el, idx) => {
-        const target = Number(el.dataset.target || 0)
-        const obj = { val: 0 }
-        gsap.to(obj, {
-          val: target,
-          duration: 1.6,
-          delay: idx * 0.14,
-          ease: 'power3.out',
-          scrollTrigger: {
-            trigger: '.cn-about__stats',
-            start: 'top 90%',
-            once: true,
-          },
-          onUpdate: () => {
-            el.textContent = Math.round(obj.val)
-          },
-          onComplete: () => {
-            gsap.fromTo(
-              el.parentElement,
-              { scale: 1 },
-              { scale: 1.08, duration: 0.18, yoyo: true, repeat: 1, ease: 'power1.inOut' }
-            )
-          },
-        })
-      })
     }, sectionRef)
 
-    return () => ctx.revert()
+    const statsEl = sectionRef.current?.querySelector('.cn-about__stats')
+    let observer
+    const tweens = []
+
+    if (statsEl) {
+      observer = new IntersectionObserver(
+        (entries) => {
+          if (!entries[0]?.isIntersecting) return
+          observer.disconnect()
+
+          const nums = statsEl.querySelectorAll('.cn-about__stat-num')
+          nums.forEach((el, idx) => {
+            const target = Number(el.dataset.target || 0)
+            const obj = { val: 1 }
+            el.textContent = '1'
+            const tw = gsap.to(obj, {
+              val: target,
+              duration: 1.8,
+              delay: idx * 0.18,
+              ease: 'power1.out',
+              onUpdate: () => {
+                el.textContent = String(Math.round(obj.val))
+              },
+              onComplete: () => {
+                el.textContent = String(target)
+                gsap.fromTo(
+                  el.parentElement,
+                  { scale: 1 },
+                  { scale: 1.1, duration: 0.2, yoyo: true, repeat: 1, ease: 'power1.inOut' }
+                )
+              },
+            })
+            tweens.push(tw)
+          })
+        },
+        { threshold: 0.35 }
+      )
+      observer.observe(statsEl)
+    }
+
+    return () => {
+      observer?.disconnect()
+      tweens.forEach((t) => t.kill())
+      ctx.revert()
+    }
   }, [])
 
   return (
@@ -123,7 +140,7 @@ export default function About() {
               {aboutStats.map((stat) => (
                 <div key={stat.label} className="cn-about__stat">
                   <div className="cn-about__stat-value">
-                    <span className="cn-about__stat-num" data-target={stat.value}>0</span>
+                    <span className="cn-about__stat-num" data-target={stat.value}>1</span>
                     <span>{stat.suffix}</span>
                   </div>
                   <p className="cn-about__stat-label">{stat.label}</p>
