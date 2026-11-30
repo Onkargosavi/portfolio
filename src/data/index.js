@@ -118,7 +118,7 @@ export const services = [
 ]
 
 export const aboutStats = [
-  { value: 2, suffix: '+', label: 'Years of experience' },
+  { value: 10, suffix: '+', label: 'Hackathons' },
   { value: 10, suffix: '+', label: 'Projects completed' },
   { value: 5, suffix: '+', label: 'Technologies mastered' },
 ]

@@ -128,12 +128,31 @@
   gap: 24px;
 }
 
+.cn-about__stat {
+  position: relative;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  transition: transform 0.35s var(--ease), background-color 0.35s var(--ease), border-color 0.35s var(--ease);
+}
+
+.cn-about__stat:hover {
+  transform: translateY(-4px);
+  background: rgba(187, 173, 158, 0.1);
+  border-color: var(--border);
+}
+
 .cn-about__stat-value {
   font-family: var(--serif);
   font-size: clamp(2.2rem, 3vw, 2.75rem);
   color: var(--text-muted);
   line-height: 1.1;
   margin-bottom: 6px;
+  transition: color 0.3s var(--ease);
+}
+
+.cn-about__stat:hover .cn-about__stat-value {
+  color: var(--text);
 }
 
 .cn-about__stat-label {

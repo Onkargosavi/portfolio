@@ -24,22 +24,45 @@ export default function About() {
         },
       })
 
-      // Animated counters
+      // Animated stat cards + counters
+      gsap.from('.cn-about__stat', {
+        y: 24,
+        scale: 0.92,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.14,
+        ease: 'back.out(1.6)',
+        clearProps: 'transform',
+        scrollTrigger: {
+          trigger: '.cn-about__stats',
+          start: 'top 90%',
+          once: true,
+        },
+      })
+
       const nums = gsap.utils.toArray('.cn-about__stat-num')
-      nums.forEach((el) => {
+      nums.forEach((el, idx) => {
         const target = Number(el.dataset.target || 0)
         const obj = { val: 0 }
         gsap.to(obj, {
           val: target,
-          duration: 1.4,
-          ease: 'power2.out',
+          duration: 1.6,
+          delay: idx * 0.14,
+          ease: 'power3.out',
           scrollTrigger: {
             trigger: '.cn-about__stats',
-            start: 'top 88%',
+            start: 'top 90%',
             once: true,
           },
           onUpdate: () => {
             el.textContent = Math.round(obj.val)
+          },
+          onComplete: () => {
+            gsap.fromTo(
+              el.parentElement,
+              { scale: 1 },
+              { scale: 1.08, duration: 0.18, yoyo: true, repeat: 1, ease: 'power1.inOut' }
+            )
           },
         })
       })
