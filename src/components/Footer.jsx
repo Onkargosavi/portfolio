@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { ArrowUpRight, Send, CheckCircle2 } from 'lucide-react'
+import { ArrowUpRight, Send, CheckCircle2, FileText } from 'lucide-react'
 import { navLinks, siteConfig } from '../data/index.js'
 import './Footer.css'
 
@@ -41,18 +41,30 @@ export default function Footer() {
               </div>
 
               <h2 className="serif-heading cn-footer__title">
-                Let’s create something<br />
+                Let’s build something<br />
                 <em>remarkable</em> together.
               </h2>
 
               <p className="cn-footer__desc">
-                Have a brand or website in mind? Share a few details and I’ll respond within 24 hours.
+                Have a project or role in mind? Share a few details and I’ll respond within 24 hours.
               </p>
 
-              <a href={`mailto:${siteConfig.email}`} className="cn-footer__mail-pill">
-                <span>{siteConfig.email}</span>
-                <ArrowUpRight size={15} />
-              </a>
+              <div className="cn-footer__actions">
+                <a href={`mailto:${siteConfig.email}`} className="cn-footer__mail-pill">
+                  <span>{siteConfig.email}</span>
+                  <ArrowUpRight size={15} />
+                </a>
+                <a
+                  href="/Onkar_Gosavi_Resume.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="cn-footer__mail-pill cn-footer__resume-pill"
+                >
+                  <FileText size={15} />
+                  <span>Resume (PDF)</span>
+                  <ArrowUpRight size={15} />
+                </a>
+              </div>
             </div>
 
             <form className="cn-footer__form" onSubmit={handleSubmit}>

@@ -87,7 +87,7 @@ export default function About() {
               <div className="cn-about__langs">
                 <span className="cn-about__detail-label">LANGUAGES</span>
                 <div className="cn-about__lang-pills">
-                  {['English', 'Hindi', 'Marathi', 'Kannada', 'French'].map((lang) => (
+                  {['English', 'Hindi', 'Marathi'].map((lang) => (
                     <span key={lang} className="cn-about__lang-pill">
                       {lang}
                     </span>

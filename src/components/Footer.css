@@ -43,6 +43,13 @@
   margin-bottom: 28px;
 }
 
+.cn-footer__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
 .cn-footer__mail-pill {
   display: inline-flex;
   align-items: center;
@@ -53,6 +60,19 @@
   color: var(--text-light);
   font-size: 14px;
   transition: border-color 0.25s var(--ease), background-color 0.25s var(--ease);
+}
+
+.cn-footer__resume-pill {
+  background: var(--bg-taupe);
+  border-color: var(--bg-taupe);
+  color: var(--bg-dark);
+  font-weight: 500;
+}
+
+.cn-footer__resume-pill:hover {
+  background: var(--bg);
+  border-color: var(--bg);
+  color: var(--bg-dark);
 }
 
 .cn-footer__mail-pill:hover {
