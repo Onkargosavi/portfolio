@@ -63,12 +63,12 @@ export const works = [
     link: '#contact',
   },
   {
-    id: 'mokka-coffee',
-    title: 'Mokka Coffee',
-    category: 'Branding',
+    id: 'flatsync',
+    title: 'FlatSync',
+    category: 'Flatmate Matching Platform · Next.js, Node.js, PostgreSQL, Socket.io, Firebase Auth',
     description:
-      'Bringing warmth, character, and everyday ritual together through a distinctive and approachable coffee brand experience.',
-    image: 'https://framerusercontent.com/images/yMFcttx2aCfIxa5gAYHrcSBCYzM.png',
+      'Built a full-stack platform that matches flatmates using a weighted compatibility algorithm across sleep schedule, cleanliness, budget overlap and lifestyle habits, with smoking and pets as hard filters. Implemented OTP-based phone verification, report/block features and real-time chat with Socket.io.',
+    image: '/images/flatsync-preview.svg',
     theme: 'dark',
     link: '#contact',
   },

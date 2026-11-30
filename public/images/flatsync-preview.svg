@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="fsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#12100e"/>
+      <stop offset="60%" style="stop-color:#1c1916"/>
+      <stop offset="100%" style="stop-color:#26201b"/>
+    </linearGradient>
+    <linearGradient id="fsCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#24201c"/>
+      <stop offset="100%" style="stop-color:#1a1714"/>
+    </linearGradient>
+    <filter id="fsShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="750" fill="url(#fsBg)"/>
+
+  <!-- Subtle grid -->
+  <g stroke="#bbad9e" stroke-width="0.5" opacity="0.06">
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="240" y1="0" x2="240" y2="750"/>
+    <line x1="480" y1="0" x2="480" y2="750"/>
+    <line x1="720" y1="0" x2="720" y2="750"/>
+    <line x1="960" y1="0" x2="960" y2="750"/>
+  </g>
+
+  <!-- App Window -->
+  <g transform="translate(68, 52)" filter="url(#fsShadow)">
+    <rect width="1064" height="646" rx="22" fill="#171412" stroke="#36302a" stroke-width="1.5"/>
+
+    <!-- Top Bar -->
+    <rect width="1064" height="58" rx="22" fill="#1f1b18"/>
+    <rect y="36" width="1064" height="22" fill="#1f1b18"/>
+    <line x1="0" y1="58" x2="1064" y2="58" stroke="#322c26" stroke-width="1"/>
+
+    <circle cx="30" cy="29" r="5.5" fill="#d97757"/>
+    <circle cx="49" cy="29" r="5.5" fill="#d9b36c"/>
+    <circle cx="68" cy="29" r="5.5" fill="#7aa874"/>
+
+    <!-- Brand -->
+    <rect x="98" y="17" width="24" height="24" rx="7" fill="#bbad9e"/>
+    <path d="M105 31 L110 24 L115 31" fill="none" stroke="#1c1916" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="132" y="34" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#fcfaf8">FlatSync</text>
+    <text x="218" y="34" font-family="Arial, sans-serif" font-size="12" fill="#9c8f82">· Smart Flatmate Matching</text>
+
+    <!-- OTP Verified Pill -->
+    <rect x="822" y="15" width="214" height="28" rx="14" fill="#213527" stroke="#3b6e47" stroke-width="1"/>
+    <circle cx="840" cy="29" r="4.5" fill="#68d391"/>
+    <text x="854" y="33" font-family="Arial, sans-serif" font-size="11.5" font-weight="600" fill="#b7f0c8">FIREBASE OTP VERIFIED</text>
+
+    <!-- Left Column: Compatibility Match Card -->
+    <g transform="translate(28, 82)">
+      <rect width="580" height="534" rx="18" fill="url(#fsCard)" stroke="#332d27" stroke-width="1"/>
+
+      <!-- Match Header -->
+      <circle cx="64" cy="60" r="28" fill="#bbad9e"/>
+      <text x="64" y="67" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#1c1916" text-anchor="middle">AR</text>
+      <text x="108" y="54" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#fcfaf8">Aarav Sharma · 2BHK Pune</text>
+      <text x="108" y="76" font-family="Arial, sans-serif" font-size="12.5" fill="#b5a89b">Software Engineer · ₹12,000 – ₹16,000 / mo</text>
+
+      <!-- Overall Match Ring -->
+      <circle cx="514" cy="64" r="34" fill="none" stroke="#2f2924" stroke-width="7"/>
+      <circle cx="514" cy="64" r="34" fill="none" stroke="#bbad9e" stroke-width="7" stroke-dasharray="200 214" stroke-dashoffset="54" stroke-linecap="round"/>
+      <text x="514" y="63" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#fcfaf8" text-anchor="middle">94%</text>
+      <text x="514" y="77" font-family="Arial, sans-serif" font-size="9" fill="#bbad9e" text-anchor="middle">MATCH</text>
+
+      <line x1="28" y1="110" x2="552" y2="110" stroke="#302a24" stroke-width="1"/>
+
+      <!-- Hard Filters -->
+      <text x="28" y="138" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9c8f82" letter-spacing="1.2">HARD FILTERS PASSED</text>
+      <rect x="28" y="152" width="136" height="30" rx="15" fill="#213527" stroke="#3b6e47" stroke-width="1"/>
+      <text x="96" y="171" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#b7f0c8" text-anchor="middle">✓ Non-Smoking</text>
+
+      <rect x="174" y="152" width="128" height="30" rx="15" fill="#213527" stroke="#3b6e47" stroke-width="1"/>
+      <text x="238" y="171" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#b7f0c8" text-anchor="middle">✓ Pet Friendly</text>
+
+      <rect x="312" y="152" width="142" height="30" rx="15" fill="#2b2622" stroke="#453d36" stroke-width="1"/>
+      <text x="383" y="171" font-family="Arial, sans-serif" font-size="12" fill="#e6ddd3" text-anchor="middle">Report / Block Ready</text>
+
+      <!-- Weighted Compatibility Bars -->
+      <text x="28" y="218" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9c8f82" letter-spacing="1.2">WEIGHTED COMPATIBILITY ALGORITHM</text>
+
+      <!-- Bar 1 -->
+      <text x="28" y="248" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#fcfaf8">Sleep Schedule (Early Bird)</text>
+      <text x="552" y="248" font-family="Arial, sans-serif" font-size="13" fill="#bbad9e" text-anchor="end">96%</text>
+      <rect x="28" y="258" width="524" height="9" rx="4.5" fill="#2d2722"/>
+      <rect x="28" y="258" width="502" height="9" rx="4.5" fill="#bbad9e"/>
+
+      <!-- Bar 2 -->
+      <text x="28" y="298" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#fcfaf8">Cleanliness &amp; Shared Spaces</text>
+      <text x="552" y="298" font-family="Arial, sans-serif" font-size="13" fill="#bbad9e" text-anchor="end">92%</text>
+      <rect x="28" y="308" width="524" height="9" rx="4.5" fill="#2d2722"/>
+      <rect x="28" y="308" width="482" height="9" rx="4.5" fill="#9d8d7c"/>
+
+      <!-- Bar 3 -->
+      <text x="28" y="348" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#fcfaf8">Budget Overlap (₹14k target)</text>
+      <text x="552" y="348" font-family="Arial, sans-serif" font-size="13" fill="#bbad9e" text-anchor="end">95%</text>
+      <rect x="28" y="358" width="524" height="9" rx="4.5" fill="#2d2722"/>
+      <rect x="28" y="358" width="496" height="9" rx="4.5" fill="#fcfaf8"/>
+
+      <!-- Bar 4 -->
+      <text x="28" y="398" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#fcfaf8">Lifestyle Habits &amp; Guests</text>
+      <text x="552" y="398" font-family="Arial, sans-serif" font-size="13" fill="#bbad9e" text-anchor="end">91%</text>
+      <rect x="28" y="408" width="524" height="9" rx="4.5" fill="#2d2722"/>
+      <rect x="28" y="408" width="474" height="9" rx="4.5" fill="#7d7063"/>
+
+      <!-- Bottom CTA Row -->
+      <rect x="28" y="456" width="248" height="44" rx="22" fill="#bbad9e"/>
+      <text x="152" y="483" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1c1916" text-anchor="middle">Connect &amp; Chat</text>
+
+      <rect x="290" y="456" width="262" height="44" rx="22" fill="#26211d" stroke="#3e362f" stroke-width="1"/>
+      <text x="421" y="483" font-family="Arial, sans-serif" font-size="13" fill="#e6ddd3" text-anchor="middle">View Full Profile</text>
+    </g>
+
+    <!-- Right Column: Socket.io Real-Time Chat & Stack -->
+    <g transform="translate(632, 82)">
+      <!-- Chat Panel -->
+      <rect width="404" height="404" rx="18" fill="#fcfaf8"/>
+      <rect width="404" height="58" rx="18" fill="#f3ede6"/>
+      <rect y="38" width="404" height="20" fill="#f3ede6"/>
+      <circle cx="28" cy="29" r="5" fill="#2f855a"/>
+      <text x="42" y="34" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1c1916">Real-Time Chat</text>
+      <text x="380" y="34" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#6f655c" text-anchor="end">Socket.io Live</text>
+
+      <!-- Msg 1 -->
+      <rect x="22" y="78" width="268" height="60" rx="14" fill="#efe8df"/>
+      <text x="36" y="102" font-family="Arial, sans-serif" font-size="12.5" fill="#1c1916">Hey! Saw we have a 94% match.</text>
+      <text x="36" y="122" font-family="Arial, sans-serif" font-size="12.5" fill="#1c1916">Still looking for a 2BHK near Baner?</text>
+
+      <!-- Msg 2 -->
+      <rect x="114" y="154" width="268" height="60" rx="14" fill="#1c1916"/>
+      <text x="128" y="178" font-family="Arial, sans-serif" font-size="12.5" fill="#fcfaf8">Yes! My budget is ₹14k and I keep</text>
+      <text x="128" y="198" font-family="Arial, sans-serif" font-size="12.5" fill="#fcfaf8">common areas super clean.</text>
+
+      <!-- Msg 3 -->
+      <rect x="22" y="230" width="246" height="54" rx="14" fill="#efe8df"/>
+      <text x="36" y="254" font-family="Arial, sans-serif" font-size="12.5" fill="#1c1916">Awesome, let’s schedule a flat</text>
+      <text x="36" y="272" font-family="Arial, sans-serif" font-size="12.5" fill="#1c1916">visit this weekend!</text>
+
+      <!-- Typing indicator -->
+      <text x="24" y="314" font-family="Arial, sans-serif" font-size="11" fill="#7d7268">Aarav is typing...</text>
+
+      <!-- Input bar -->
+      <rect x="20" y="334" width="364" height="48" rx="24" fill="#f3ede6" stroke="#ded4c9" stroke-width="1"/>
+      <text x="40" y="363" font-family="Arial, sans-serif" font-size="12.5" fill="#8c8075">Type a message...</text>
+      <rect x="304" y="342" width="72" height="32" rx="16" fill="#1c1916"/>
+      <text x="340" y="362" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#fcfaf8" text-anchor="middle">Send</text>
+
+      <!-- Stack Pill Box -->
+      <g transform="translate(0, 422)">
+        <rect width="404" height="112" rx="18" fill="#221e1b" stroke="#36302a" stroke-width="1"/>
+        <text x="22" y="30" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#bbad9e" letter-spacing="1.2">ARCHITECTURE STACK</text>
+
+        <rect x="22" y="46" width="74" height="26" rx="13" fill="#2f2a25"/>
+        <text x="59" y="63" font-family="Arial, sans-serif" font-size="11" fill="#fcfaf8" text-anchor="middle">Next.js</text>
+
+        <rect x="104" y="46" width="74" height="26" rx="13" fill="#2f2a25"/>
+        <text x="141" y="63" font-family="Arial, sans-serif" font-size="11" fill="#fcfaf8" text-anchor="middle">Node.js</text>
+
+        <rect x="186" y="46" width="92" height="26" rx="13" fill="#2f2a25"/>
+        <text x="232" y="63" font-family="Arial, sans-serif" font-size="11" fill="#fcfaf8" text-anchor="middle">PostgreSQL</text>
+
+        <rect x="286" y="46" width="96" height="26" rx="13" fill="#bbad9e"/>
+        <text x="334" y="63" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#1c1916" text-anchor="middle">Socket.io</text>
+
+        <rect x="22" y="78" width="114" height="24" rx="12" fill="#2f2a25"/>
+        <text x="79" y="94" font-family="Arial, sans-serif" font-size="10.5" fill="#e6ddd3" text-anchor="middle">Firebase Auth</text>
+
+        <rect x="144" y="78" width="136" height="24" rx="12" fill="#2f2a25"/>
+        <text x="212" y="94" font-family="Arial, sans-serif" font-size="10.5" fill="#e6ddd3" text-anchor="middle">Weighted Matching</text>
+      </g>
+    </g>
+  </g>
+</svg>

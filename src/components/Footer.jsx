@@ -93,11 +93,11 @@ export default function Footer() {
               </div>
 
               <div className="cn-footer__field">
-                <label htmlFor="cn-msg">Project details</label>
+                <label htmlFor="cn-msg">Inquiry</label>
                 <textarea
                   id="cn-msg"
                   rows={3}
-                  placeholder="Tell me about your project, tech stack, and timeline..."
+                  placeholder="Write your inquiry or message..."
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                   required
@@ -123,7 +123,9 @@ export default function Footer() {
           {/* Bottom Bar */}
           <div className="cn-footer__bottom">
             <div className="cn-footer__brand">
-              <span style={{fontFamily:"Georgia,serif",fontSize:"1.1rem",fontStyle:"italic",color:"var(--text-light)"}}>OG</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" className="cn-footer__logo" aria-hidden="true">
+                <path d="M12 2L13.8 8.2L19.1 4.9L15.8 10.2L22 12L15.8 13.8L19.1 19.1L13.8 15.8L12 22L10.2 15.8L4.9 19.1L8.2 13.8L2 12L8.2 10.2L4.9 4.9L10.2 8.2L12 2Z" />
+              </svg>
               <span>{siteConfig.brand}</span>
             </div>
 
@@ -136,9 +138,9 @@ export default function Footer() {
             </nav>
 
             <div className="cn-footer__socials">
-              <a href="https://github.com/Onkargosavi" target="_blank" rel="noreferrer">GitHub</a>
-              <a href="https://linkedin.com/in/onkar-gosavii" target="_blank" rel="noreferrer">Email</a>
-              <a href="https://gosavionkar52@gmail.com" target="_blank" rel="noreferrer">Email</a>
+              <a href={siteConfig.github} target="_blank" rel="noreferrer">GitHub</a>
+              <a href={siteConfig.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="tel:+917796525302">+91 7796525302</a>
             </div>
           </div>
 

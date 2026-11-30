@@ -113,11 +113,6 @@ export default function Hero({ loaded }) {
         <div className="cn-hero__grid">
           {/* Left Column */}
           <div className="cn-hero__left">
-            <div className="cn-hero__eyebrow hero-anim">
-              <span className="cn-hero__dot" />
-              <span>AVAILABLE FOR PROJECT</span>
-            </div>
-
             <h1 className="cn-hero__title serif-heading hero-anim">
               Hi, I’m <em>{siteConfig.name}</em> —<br />
               I build scalable<br />
