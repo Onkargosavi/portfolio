@@ -1,9 +1,8 @@
-import React, { useState, useEffect, useCallback } from 'react'
+import React, { useEffect } from 'react'
 import Lenis from 'lenis'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
-import TwistBand     from './components/TwistBand.jsx'
 import Navbar        from './components/Navbar.jsx'
 import Hero          from './components/Hero.jsx'
 import Projects      from './components/Projects.jsx'
@@ -18,10 +17,7 @@ import './styles/global.css'
 gsap.registerPlugin(ScrollTrigger)
 
 export default function App() {
-  const [loading, setLoading] = useState(true)
-
   useEffect(() => {
-    if (loading) return
     const lenis = new Lenis({
       duration: 1.15,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -39,27 +35,20 @@ export default function App() {
       cancelAnimationFrame(rafId)
       lenis.destroy()
     }
-  }, [loading])
-
-  const handleIntroComplete = useCallback(() => {
-    setLoading(false)
   }, [])
 
   return (
     <>
-      {loading && <TwistBand onComplete={handleIntroComplete} />}
-      <div style={{ visibility: loading ? 'hidden' : 'visible' }}>
-        <Navbar loaded={!loading} />
-        <main>
-          <Hero loaded={!loading} />
-          <Projects />
-          <Services />
-          <About />
-          <VisualStories />
-          <Process />
-        </main>
-        <Footer />
-      </div>
+      <Navbar loaded={true} />
+      <main>
+        <Hero loaded={true} />
+        <Projects />
+        <Services />
+        <About />
+        <VisualStories />
+        <Process />
+      </main>
+      <Footer />
     </>
   )
 }
